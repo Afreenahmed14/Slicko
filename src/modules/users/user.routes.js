@@ -1,0 +1,13 @@
+const router = require("express").Router();
+const controller = require("./user.controller");
+const { protect } = require("../../middleware/auth");
+const validate = require("../../middleware/validate");
+const schemas = require("./user.validation");
+router.use(protect);
+router.get("/me", controller.me);
+router.patch("/me", validate(schemas.updateProfile), controller.updateMe);
+router.get("/me/addresses", controller.listAddresses);
+router.post("/me/addresses", validate(schemas.addAddress), controller.addAddress);
+router.patch("/me/addresses/:addressId", validate(schemas.updateAddress), controller.updateAddress);
+router.delete("/me/addresses/:addressId", controller.deleteAddress);
+module.exports = router;
