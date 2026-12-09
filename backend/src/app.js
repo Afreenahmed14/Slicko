@@ -32,6 +32,7 @@ app.get("/api/v1/health", (req, res) => res.json({
 app.use("/api/v1/auth", require("./modules/auth/auth.routes"));
 app.use("/api/v1/users", require("./modules/users/user.routes"));
 app.use("/api/v1/categories", require("./modules/categories/category.routes"));
+app.use("/api/v1/sellers", require("./modules/sellers/seller.routes")); // <-- added by Sachin
 app.use(notFound);
 app.use(errorHandler);
 module.exports = app;
