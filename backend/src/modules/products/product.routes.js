@@ -6,5 +6,9 @@ const schemas = require("./product.validation");
 
 router.use(protect, authorize("seller"));
 router.post("/", validate(schemas.create), controller.create);
+router.get("/", validate(schemas.list), controller.listMine);
+router.get("/:productId", validate(schemas.productId), controller.getMine);
+router.patch("/:productId", validate(schemas.update), controller.updateMine);
+router.delete("/:productId", validate(schemas.productId), controller.removeMine);
 
 module.exports = router;

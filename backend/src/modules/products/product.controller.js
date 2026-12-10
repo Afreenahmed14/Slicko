@@ -37,4 +37,82 @@ const create = asyncHandler(async (req, res) => {
   res.status(201).json({ success: true, message: "Product created", data: { product } });
 });
 
-module.exports = { create };
+const listMine = asyncHandler(async (req, res) => {
+  const seller = await getApprovedSeller(req.user.id);
+  const { status, page, limit } = req.validated.query;
+
+  const filter = { seller: seller._id };
+  if (status) filter.status = status;
+
+  const [products, total] = await Promise.all([
+    Product.find(filter)
+      .populate("category", "name slug")
+      .sort({ createdAt: -1 })
+      .skip((page - 1) * limit)
+      .limit(limit),
+    Product.countDocuments(filter)
+  ]);
+
+  res.json({
+    success: true,
+    data: {
+      products,
+      pagination: { page, limit, total, pages: Math.ceil(total / limit) }
+    }
+  });
+});
+
+const findOwnProduct = async (productId, sellerId) => {
+  const product = await Product.findOne({ _id: productId, seller: sellerId });
+  if (!product) throw new ApiError(404, "Product not found");
+  return product;
+};
+
+const getMine = asyncHandler(async (req, res) => {
+  const seller = await getApprovedSeller(req.user.id);
+  const product = await findOwnProduct(req.validated.params.productId, seller._id);
+  res.json({ success: true, data: { product } });
+});
+
+const updateMine = asyncHandler(async (req, res) => {
+  const seller = await getApprovedSeller(req.user.id);
+  const product = await findOwnProduct(req.validated.params.productId, seller._id);
+  const { categoryId, ...changes } = req.validated.body;
+
+  if (product.status === "blocked" && changes.status) {
+    throw new ApiError(403, "This product is blocked by admin. You cannot change its status");
+  }
+
+  if (categoryId) {
+    const category = await Category.exists({ _id: categoryId, isActive: true });
+    if (!category) throw new ApiError(404, "Category not found");
+    changes.category = categoryId;
+  }
+
+  // Keep the same variant _id for the same SKU, since carts and orders may refer to it
+  if (changes.variants) {
+    changes.variants = changes.variants.map((variant) => {
+      const old = product.variants.find((item) => item.sku === variant.sku.toUpperCase());
+      return old ? { ...variant, _id: old._id } : variant;
+    });
+  }
+
+  product.set(changes);
+  await product.save();
+
+  res.json({ success: true, message: "Product updated", data: { product } });
+});
+
+const removeMine = asyncHandler(async (req, res) => {
+  const seller = await getApprovedSeller(req.user.id);
+  const product = await findOwnProduct(req.validated.params.productId, seller._id);
+
+  if (product.status === "blocked") {
+    throw new ApiError(403, "This product is blocked by admin. You cannot delete it");
+  }
+
+  await product.deleteOne();
+  res.json({ success: true, message: "Product deleted" });
+});
+
+module.exports = { create, listMine, getMine, updateMine, removeMine };
