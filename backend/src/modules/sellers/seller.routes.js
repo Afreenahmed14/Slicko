@@ -7,5 +7,6 @@ const schemas = require("./seller.validation");
 router.use(protect);
 router.post("/apply", validate(schemas.apply), controller.apply);
 router.get("/me", controller.me);
+router.get("/me/dashboard", controller.dashboard);
 
 module.exports = router;
