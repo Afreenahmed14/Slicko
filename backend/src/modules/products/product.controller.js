@@ -115,4 +115,18 @@ const removeMine = asyncHandler(async (req, res) => {
   res.json({ success: true, message: "Product deleted" });
 });
 
-module.exports = { create, listMine, getMine, updateMine, removeMine };
+const updateStock = asyncHandler(async (req, res) => {
+  const seller = await getApprovedSeller(req.user.id);
+  const { productId, variantId } = req.validated.params;
+
+  const product = await Product.findOneAndUpdate(
+    { _id: productId, seller: seller._id, "variants._id": variantId },
+    { $set: { "variants.$.stock": req.validated.body.stock } },
+    { new: true }
+  );
+  if (!product) throw new ApiError(404, "Product or variant not found");
+
+  res.json({ success: true, message: "Stock updated", data: { product } });
+});
+
+module.exports = { create, listMine, getMine, updateMine, removeMine, updateStock };

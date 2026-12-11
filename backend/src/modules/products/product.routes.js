@@ -10,5 +10,6 @@ router.get("/", validate(schemas.list), controller.listMine);
 router.get("/:productId", validate(schemas.productId), controller.getMine);
 router.patch("/:productId", validate(schemas.update), controller.updateMine);
 router.delete("/:productId", validate(schemas.productId), controller.removeMine);
+router.patch("/:productId/variants/:variantId/stock", validate(schemas.stock), controller.updateStock);
 
 module.exports = router;

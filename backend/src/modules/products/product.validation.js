@@ -47,5 +47,9 @@ module.exports = {
       page: z.coerce.number().int().min(1).default(1),
       limit: z.coerce.number().int().min(1).max(50).default(10)
     })
+  }),
+  stock: z.object({
+    params: z.object({ productId: objectId, variantId: objectId }),
+    body: z.object({ stock: z.number().int().min(0) })
   })
 };
