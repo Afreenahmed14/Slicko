@@ -14,5 +14,6 @@ router.get("/products", validate(productSchemas.list), controller.listProducts);
 router.get("/products/:productId", validate(productSchemas.productId), controller.getProduct);
 router.patch("/products/:productId/block", validate(schemas.block), controller.blockProduct);
 router.patch("/products/:productId/unblock", validate(productSchemas.productId), controller.unblockProduct);
+router.get("/dashboard", controller.getDashboard);
 
 module.exports = router;

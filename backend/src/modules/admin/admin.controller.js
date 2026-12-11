@@ -119,6 +119,23 @@ const unblockProduct = asyncHandler(async (req, res) => {
   res.json({ success: true, message: "Product unblocked", data: { product } });
 });
 
+const countByStatus = async (Model, statuses) => {
+  const rows = await Model.aggregate([{ $group: { _id: "$status", count: { $sum: 1 } } }]);
+  const counts = Object.fromEntries(statuses.map((status) => [status, 0]));
+  rows.forEach((row) => { counts[row._id] = row.count; });
+  return { total: rows.reduce((sum, row) => sum + row.count, 0), ...counts };
+};
+
+const getDashboard = asyncHandler(async (req, res) => {
+  const [users, sellers, products] = await Promise.all([
+    User.countDocuments(),
+    countByStatus(Seller, ["pending", "approved", "rejected", "suspended"]),
+    countByStatus(Product, ["draft", "active", "blocked"])
+  ]);
+
+  res.json({ success: true, data: { users: { total: users }, sellers, products } });
+});
+
 module.exports = {
   listSellers,
   approveSeller,
@@ -126,5 +143,6 @@ module.exports = {
   listProducts,
   getProduct,
   blockProduct,
-  unblockProduct
+  unblockProduct,
+  getDashboard
 };
