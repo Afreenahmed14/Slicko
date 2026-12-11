@@ -18,5 +18,11 @@ module.exports = {
     body: z.object({
       reason: z.string().trim().min(3).max(500)
     })
+  }),
+  block: z.object({
+    params: z.object({ productId: objectId }),
+    body: z.object({
+      reason: z.string().trim().min(3).max(500)
+    })
   })
 };

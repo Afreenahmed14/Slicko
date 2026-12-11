@@ -1,5 +1,6 @@
 const Seller = require("../sellers/seller.model");
 const User = require("../users/user.model");
+const Product = require("../products/product.model");
 const ApiError = require("../../utils/apiError");
 const asyncHandler = require("../../utils/asyncHandler");
 
@@ -65,4 +66,65 @@ const rejectSeller = asyncHandler(async (req, res) => {
   res.json({ success: true, message: "Seller rejected", data: { seller } });
 });
 
-module.exports = { listSellers, approveSeller, rejectSeller };
+const listProducts = asyncHandler(async (req, res) => {
+  const { status, page, limit } = req.validated.query;
+  const filter = status ? { status } : {};
+
+  const [products, total] = await Promise.all([
+    Product.find(filter)
+      .populate("seller", "storeName status")
+      .populate("category", "name slug")
+      .sort({ createdAt: -1 })
+      .skip((page - 1) * limit)
+      .limit(limit),
+    Product.countDocuments(filter)
+  ]);
+
+  res.json({
+    success: true,
+    data: { products, pagination: { page, limit, total, pages: Math.ceil(total / limit) } }
+  });
+});
+
+const getProduct = asyncHandler(async (req, res) => {
+  const product = await Product.findById(req.validated.params.productId)
+    .populate("seller", "storeName status")
+    .populate("category", "name slug");
+  if (!product) throw new ApiError(404, "Product not found");
+
+  res.json({ success: true, data: { product } });
+});
+
+const blockProduct = asyncHandler(async (req, res) => {
+  const product = await Product.findById(req.validated.params.productId);
+  if (!product) throw new ApiError(404, "Product not found");
+  if (product.status === "blocked") throw new ApiError(409, "Product is already blocked");
+
+  product.status = "blocked";
+  product.blockReason = req.validated.body.reason;
+  await product.save();
+
+  res.json({ success: true, message: "Product blocked", data: { product } });
+});
+
+const unblockProduct = asyncHandler(async (req, res) => {
+  const product = await Product.findById(req.validated.params.productId);
+  if (!product) throw new ApiError(404, "Product not found");
+  if (product.status !== "blocked") throw new ApiError(409, "Product is not blocked");
+
+  product.status = "draft";
+  product.blockReason = "";
+  await product.save();
+
+  res.json({ success: true, message: "Product unblocked", data: { product } });
+});
+
+module.exports = {
+  listSellers,
+  approveSeller,
+  rejectSeller,
+  listProducts,
+  getProduct,
+  blockProduct,
+  unblockProduct
+};
