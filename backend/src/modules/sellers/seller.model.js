@@ -22,6 +22,7 @@ const sellerSchema = new mongoose.Schema({
     index: true
   },
   rejectionReason: { type: String, trim: true, maxlength: 500, default: "" },
+  suspensionReason: { type: String, trim: true, maxlength: 500, default: "" },
   reviewedBy: { type: mongoose.Schema.Types.ObjectId, ref: "User", default: null },
   reviewedAt: { type: Date, default: null }
 }, { timestamps: true, versionKey: false });

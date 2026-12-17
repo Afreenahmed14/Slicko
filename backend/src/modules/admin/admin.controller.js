@@ -66,6 +66,38 @@ const rejectSeller = asyncHandler(async (req, res) => {
   res.json({ success: true, message: "Seller rejected", data: { seller } });
 });
 
+const suspendSeller = asyncHandler(async (req, res) => {
+  const seller = await Seller.findById(req.validated.params.sellerId);
+  if (!seller) throw new ApiError(404, "Seller not found");
+  if (seller.status !== "approved") {
+    throw new ApiError(409, `Only approved sellers can be suspended (current status: ${seller.status})`);
+  }
+
+  seller.status = "suspended";
+  seller.suspensionReason = req.validated.body.reason;
+  seller.reviewedBy = req.user.id;
+  seller.reviewedAt = new Date();
+  await seller.save();
+
+  res.json({ success: true, message: "Seller suspended", data: { seller } });
+});
+
+const reinstateSeller = asyncHandler(async (req, res) => {
+  const seller = await Seller.findById(req.validated.params.sellerId);
+  if (!seller) throw new ApiError(404, "Seller not found");
+  if (seller.status !== "suspended") {
+    throw new ApiError(409, `Only suspended sellers can be reinstated (current status: ${seller.status})`);
+  }
+
+  seller.status = "approved";
+  seller.suspensionReason = "";
+  seller.reviewedBy = req.user.id;
+  seller.reviewedAt = new Date();
+  await seller.save();
+
+  res.json({ success: true, message: "Seller reinstated", data: { seller } });
+});
+
 const listProducts = asyncHandler(async (req, res) => {
   const { status, page, limit } = req.validated.query;
   const filter = status ? { status } : {};
@@ -140,6 +172,8 @@ module.exports = {
   listSellers,
   approveSeller,
   rejectSeller,
+  suspendSeller,
+  reinstateSeller,
   listProducts,
   getProduct,
   blockProduct,
