@@ -128,6 +128,8 @@ Base path: `/admin`. Any non-admin gets `403`.
 | GET | `/admin/sellers?status=&page=&limit=` | List seller applications |
 | PATCH | `/admin/sellers/:sellerId/approve` | Approve (the user's role becomes `seller`) |
 | PATCH | `/admin/sellers/:sellerId/reject` | Reject, body `{ "reason": "3 to 500 characters" }` |
+| PATCH | `/admin/sellers/:sellerId/suspend` | Suspend an approved seller, body `{ "reason": "3 to 500 characters" }` |
+| PATCH | `/admin/sellers/:sellerId/reinstate` | Reinstate a suspended seller |
 | GET | `/admin/products?status=&page=&limit=` | List all products |
 | GET | `/admin/products/:productId` | View one product |
 | PATCH | `/admin/products/:productId/block` | Block, body `{ "reason": "3 to 500 characters" }` |
