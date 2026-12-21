@@ -57,6 +57,7 @@ export default function ProductDetailsScreen() {
   const { id: rawId } = useLocalSearchParams<{ id: string }>();
   const id = Array.isArray(rawId) ? rawId[0] : rawId;
   const offline = useIsOffline();
+  const previewOnly = typeof id === 'string' && id.startsWith('dummyjson-');
 
   // The card the customer tapped is already in the recently-viewed store, so the hero photo appears instantly.
   const hint = useRecentlyViewed().find((p) => p.id === id);
@@ -248,7 +249,12 @@ export default function ProductDetailsScreen() {
         </Animated.View>
       ) : null}
 
-      <ProductPurchaseBar onAdd={() => purchase('add')} onBuy={() => purchase('buy')} busy={busy} soldOut={allOut} />
+      {previewOnly ? (
+        <View style={[styles.previewOnlyBar, { backgroundColor: colors.pill, borderColor: colors.border, paddingBottom: Math.max(insets.bottom, 12) }]}>
+          <Text style={[styles.previewOnlyTitle, { color: colors.textPrimary }]}>EXTERNAL PRODUCT PREVIEW</Text>
+          <Text style={[styles.previewOnlyText, { color: colors.textSecondary }]}>SLICKO shopping will be available when the catalogue API is connected.</Text>
+        </View>
+      ) : <ProductPurchaseBar onAdd={() => purchase('add')} onBuy={() => purchase('buy')} busy={busy} soldOut={allOut} />}
       <ProductToCartAnimation ref={flightRef} />
     </View>
   );
@@ -256,6 +262,9 @@ export default function ProductDetailsScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1 },
+  previewOnlyBar: { position: 'absolute', left: 14, right: 14, bottom: 0, borderWidth: 1, borderRadius: 22, paddingTop: 13, paddingHorizontal: 16, alignItems: 'center', gap: 4 },
+  previewOnlyTitle: { fontSize: 10, fontWeight: '900', letterSpacing: 1.4 },
+  previewOnlyText: { fontSize: 12, textAlign: 'center', lineHeight: 17 },
   offline: { marginHorizontal: GUTTER, marginBottom: 8, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 12 },
   offlineText: { color: '#fff', fontWeight: '700', fontSize: 12.5, textAlign: 'center' },
   toast: { position: 'absolute', alignSelf: 'center', maxWidth: '92%', flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 22, borderWidth: 1, zIndex: 40 },

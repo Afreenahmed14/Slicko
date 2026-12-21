@@ -13,10 +13,46 @@ export const mockLooks: Look[] = [
   { id: 'after-hours', title: 'After Hours', subtitle: 'Sleek • Bold • Night-ready', cta: 'Shop This Look', imageKey: 'x-look-night' },
 ];
 export const mockReels: Reel[] = [
-  { id: 'r1', title: 'Styling one blazer 4 ways', views: 1_240_000, durationSec: 38, imageKey: 'x-reel-1', products: [P('rp1', 'Tailored Blazer', 4999, 'prod-casual-jacket'), P('rp2', 'Wide-Leg Trousers', 2199, 'prod-casual-jacket')] },
-  { id: 'r2', title: 'Monsoon-proof outfits', views: 842_000, durationSec: 24, imageKey: 'x-reel-2', products: [P('rp3', 'Trench Coat', 5499, 'prod-casual-jacket'), P('rp4', 'Chunky Sneakers', 3299, 'cat-footwear')] },
-  { id: 'r3', title: 'Thrift-store glow up', views: 531_000, durationSec: 52, imageKey: 'x-reel-3', products: [P('rp5', 'Denim Jacket', 3499, 'prod-casual-jacket')] },
-  { id: 'r4', title: 'Festive fits under ₹2,000', views: 2_100_000, durationSec: 31, imageKey: 'x-reel-4', products: [P('rp6', 'Embroidered Kurta', 1799, 'prod-floral-dress'), P('rp7', 'Jutti Flats', 899, 'cat-footwear')] },
+  {
+    id: 'r1', title: 'The modern office uniform', views: 1_240_000, durationSec: 38, category: 'Workwear', imageKey: 'x-reel-1',
+    products: [
+      { ...P('rp1', 'Tailored Beige Blazer', 4999, 'prod-casual-jacket'), slot: 'clothing', category: 'blazers' },
+      { ...P('rp2', 'Soft White Blouse', 1599, 'prod-knit-sweater'), slot: 'clothing', category: 'shirts' },
+      { ...P('rp3', 'Matching Tailored Trousers', 2499, 'prod-casual-jacket'), slot: 'clothing', category: 'trousers' },
+      { ...P('rp4', 'Pointed Court Heels', 2899, 'cat-footwear'), slot: 'footwear', category: 'heels' },
+      { ...P('rp5', 'Structured Work Tote', 2799, 'cat-bags'), slot: 'bags', category: 'work-bags' },
+    ],
+  },
+  {
+    id: 'r2', title: 'The modern everyday uniform', views: 842_000, durationSec: 24, category: 'Everyday', imageKey: 'x-reel-2',
+    products: [
+      { ...P('rp6', 'Deep Green Overshirt', 2999, 'prod-casual-jacket'), slot: 'clothing', category: 'shirts' },
+      { ...P('rp7', 'Essential White Crew-Neck Tee', 999, 'prod-knit-sweater'), slot: 'clothing', category: 't-shirts' },
+      { ...P('rp8', 'Relaxed Beige Cargo Trousers', 2199, 'prod-casual-jacket'), slot: 'clothing', category: 'trousers' },
+      { ...P('rp9', 'Minimal White Sneakers', 3299, 'cat-footwear'), slot: 'footwear', category: 'sneakers' },
+      { ...P('rp10', 'Classic Steel Watch', 2499, 'cat-watches'), slot: 'accessories', category: 'watches' },
+    ],
+  },
+  {
+    id: 'r3', title: 'Weekend street-style, head to toe', views: 531_000, durationSec: 52, category: 'Streetwear', imageKey: 'x-reel-3',
+    products: [
+      { ...P('rp11', 'Pink Overshirt', 1799, 'prod-oversized-hoodie'), slot: 'clothing', category: 'shirts' },
+      { ...P('rp12', 'Ribbed White Top', 799, 'prod-knit-sweater'), slot: 'clothing', category: 'tops' },
+      { ...P('rp13', 'Wide-Leg Denim', 1999, 'prod-casual-jacket'), slot: 'clothing', category: 'jeans' },
+      { ...P('rp14', 'Everyday Platform Sneakers', 2799, 'cat-footwear'), slot: 'footwear', category: 'sneakers' },
+      { ...P('rp15', 'Mini Shoulder Bag', 1599, 'cat-bags'), slot: 'bags', category: 'bags' },
+    ],
+  },
+  {
+    id: 'r4', title: 'Festive dressing, beautifully paired', views: 2_100_000, durationSec: 31, category: 'Festive', imageKey: 'x-reel-4',
+    products: [
+      { ...P('rp16', 'Embroidered Festive Kurta', 1799, 'prod-floral-dress'), slot: 'clothing', category: 'ethnic-wear' },
+      { ...P('rp17', 'Coordinated Straight Pants', 999, 'prod-floral-dress'), slot: 'clothing', category: 'ethnic-bottoms' },
+      { ...P('rp18', 'Lightweight Dupatta', 499, 'prod-floral-dress'), slot: 'clothing', category: 'dupattas' },
+      { ...P('rp19', 'Embellished Jutti Flats', 899, 'cat-footwear'), slot: 'footwear', category: 'ethnic-footwear' },
+      { ...P('rp20', 'Festive Drop Earrings', 699, 'cat-beauty'), slot: 'accessories', category: 'jewellery' },
+    ],
+  },
 ];
 const T = (id: string, name: string, tagline?: string, imageKey?: string): Tile => ({ id, name, tagline, imageKey });
 export const mockOccasionEdit: Tile[] = [
@@ -47,7 +83,7 @@ export const mockBudget: Tile[] = [
   T('b1', 'Tees & Tops', 'From ₹299', 'x-bud-1'), T('b2', 'Kurtis', 'From ₹499', 'x-bud-2'), T('b3', 'Jeans', 'From ₹799', 'x-bud-3'), T('b4', 'Sneakers', 'From ₹899', 'x-bud-4'),
 ];
 export const mockBattles: Battle[] = [
-  { id: 'bt1', question: 'Which weekend outfit wins?', a: T('bt1a', 'Denim & Tee'), b: T('bt1b', 'Co-ord Set') },
-  { id: 'bt2', question: 'Date-night pick?', a: T('bt2a', 'Little Black Dress'), b: T('bt2b', 'Tailored Suit') },
-  { id: 'bt3', question: 'Best airport look?', a: T('bt3a', 'Joggers & Hoodie'), b: T('bt3b', 'Linen Set') },
+  { id: 'bt1', question: 'Which weekend outfit wins?', a: T('bt1a', 'Denim & Tee', 'Casual classic', 'x-reel-3'), b: T('bt1b', 'Co-ord Set', 'Effortless polish', 'x-reel-2') },
+  { id: 'bt2', question: 'Date-night pick?', a: T('bt2a', 'Little Black Dress', 'After-dark icon', 'x-reel-1'), b: T('bt2b', 'Tailored Suit', 'Sharp statement', 'x-aes-oldmoney') },
+  { id: 'bt3', question: 'Best airport look?', a: T('bt3a', 'Joggers & Hoodie', 'Airport comfort', 'x-aes-street'), b: T('bt3b', 'Linen Set', 'Easy elegance', 'x-look-brunch') },
 ];

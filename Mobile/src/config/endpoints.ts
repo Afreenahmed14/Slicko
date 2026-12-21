@@ -53,6 +53,19 @@ export const ENDPOINTS = {
   tryOn: {
     /** Optional. Virtual Try-On is only offered as a working feature when this is configured. */
     create: process.env.EXPO_PUBLIC_ENDPOINT_TRYON_CREATE ?? null,
+    /** Optional. Multi-product outfit try-on (Vibes). POST multipart → job. Enabled only when set. */
+    outfit: process.env.EXPO_PUBLIC_ENDPOINT_TRYON_OUTFIT ?? null,
+    outfitStatus: e('TRYON_OUTFIT_STATUS', '/tryon/outfits/:jobId'),
+    outfitDeletePhoto: e('TRYON_OUTFIT_DELETE_PHOTO', '/tryon/outfits/:jobId/photo'),
+  },
+  explore: {
+    /** Backend endpoint that returns real Vibes reels and their catalogue product combos. */
+    reels: e('EXPLORE_REELS', '/explore/reels'),
+  },
+  vibes: {
+    recommendedReels: e('VIBES_RECOMMENDED', '/explore/reels/:reelId/recommended'),
+    like: e('VIBES_LIKE', '/explore/reels/:reelId/like'),
+    follow: e('VIBES_FOLLOW', '/creators/:creatorId/follow'),
   },
   notifications: {
     unreadCount: e('NOTIFICATIONS_UNREAD', '/notifications/unread-count'),

@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useSyncExternalStore } from 'react';
 
 /** Saved looks (device-local snapshot so the board renders offline). */
-export type SavedLook = { id: string; title: string; imageUrl?: string | null; imageKey?: string };
+export type SavedLook = { id: string; title: string; imageUrl?: string | null; imageKey?: string; kind?: 'look' | 'reel'; sourceId?: string };
 const KEY = 'slicko.moodboard';
 let items: SavedLook[] = [];
 const ls = new Set<() => void>();

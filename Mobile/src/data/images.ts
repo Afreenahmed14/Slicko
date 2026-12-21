@@ -37,7 +37,7 @@ export const IMG: Record<string, ImageSourcePropType | undefined> = {
   'x-look-campus': require('../assets/fashion/section-occasion-everyday.jpg'),
   'x-look-brunch': require('../assets/fashion/section-journal-resort.jpg'),
   'x-look-night': require('../assets/fashion/dummy-ethnicwear.jpg'),
-  'x-reel-1': require('../assets/fashion/dummy-men-fashion.jpg'),
+  'x-reel-1': require('../assets/fashion/section-occasion-workwear.jpg'),
   'x-reel-2': require('../assets/fashion/dummy-men-fashion.jpg'),
   'x-reel-3': require('../assets/fashion/dummy-women-fashion.jpg'),
   'x-reel-4': require('../assets/fashion/dummy-ethnicwear.jpg'),
