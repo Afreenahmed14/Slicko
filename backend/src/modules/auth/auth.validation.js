@@ -11,4 +11,6 @@ const loginSchema = z.object({ body: z.object({
   email: z.string().trim().email(),
   password: z.string().min(1).max(72)
 }) });
-module.exports = { registerSchema, loginSchema };
+const forgotSchema = z.object({ body: z.object({ email: z.string().trim().email().max(254) }) });
+const resetSchema = z.object({ body: z.object({ token: z.string().regex(/^[a-f\d]{64}$/i), password: z.string().min(8).max(72) }) });
+module.exports = { registerSchema, loginSchema, forgotSchema, resetSchema };

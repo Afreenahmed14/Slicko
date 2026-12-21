@@ -14,7 +14,8 @@ const protect = asyncHandler(async (req, res, next) => {
   } catch {
     throw new ApiError(401, "Invalid or expired access token");
   }
-  const user = await User.findById(payload.sub).select("-passwordHash -refreshSessions.tokenHash");
+  // const user = await User.findById(payload.sub).select("-passwordHash -refreshSessions.tokenHash");
+  const user = await User.findById(payload.sub).select("-passwordHash");
   if (!user || !user.isActive || user.tokenVersion !== payload.tokenVersion) {
     throw new ApiError(401, "Session is no longer valid");
   }

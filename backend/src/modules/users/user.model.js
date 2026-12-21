@@ -31,6 +31,8 @@ const userSchema = new mongoose.Schema({
   isActive: { type: Boolean, default: true },
   isEmailVerified: { type: Boolean, default: false },
   tokenVersion: { type: Number, default: 0 },
+  passwordResetTokenHash: { type: String, select: false },
+  passwordResetExpiresAt: { type: Date, select: false },
   addresses: { type: [addressSchema], default: [] },
   refreshSessions: { type: [refreshSessionSchema], default: [], select: false }
 }, { timestamps: true, versionKey: false });
@@ -40,6 +42,8 @@ userSchema.set("toJSON", {
     delete ret.passwordHash;
     delete ret.refreshSessions;
     delete ret.tokenVersion;
+    delete ret.passwordResetTokenHash;
+    delete ret.passwordResetExpiresAt;
     return ret;
   }
 });

@@ -1,4 +1,6 @@
+const bcrypt = require("bcryptjs");
 const User = require("./user.model");
+const env = require("../../config/env");
 const ApiError = require("../../utils/apiError");
 const asyncHandler = require("../../utils/asyncHandler");
 const me = asyncHandler(async (req, res) => {
@@ -7,7 +9,7 @@ const me = asyncHandler(async (req, res) => {
 });
 const updateMe = asyncHandler(async (req, res) => {
   const allowed = ["firstName", "lastName", "phone"];
-  const updates = Object.fromEntries(Object.entries(req.body).filter(([key]) => allowed.includes(key)));
+  const updates = Object.fromEntries(Object.entries(req.validated.body).filter(([key]) => allowed.includes(key)));
   const user = await User.findByIdAndUpdate(req.user.id, { $set: updates }, { new: true, runValidators: true });
   res.json({ success: true, message: "Profile updated", data: { user } });
 });
@@ -17,7 +19,7 @@ const listAddresses = asyncHandler(async (req, res) => {
 });
 const addAddress = asyncHandler(async (req, res) => {
   const user = await User.findById(req.user.id);
-  const address = { ...req.body };
+  const address = { ...req.validated.body };
   if (address.isDefault || user.addresses.length === 0) user.addresses.forEach(a => { a.isDefault = false; });
   if (user.addresses.length === 0) address.isDefault = true;
   user.addresses.push(address);
@@ -28,8 +30,8 @@ const updateAddress = asyncHandler(async (req, res) => {
   const user = await User.findById(req.user.id);
   const address = user.addresses.id(req.params.addressId);
   if (!address) throw new ApiError(404, "Address not found");
-  if (req.body.isDefault) user.addresses.forEach(a => { a.isDefault = false; });
-  Object.assign(address, req.body);
+  if (req.validated.body.isDefault) user.addresses.forEach(a => { a.isDefault = false; });
+  Object.assign(address, req.validated.body);
   await user.save();
   res.json({ success: true, message: "Address updated", data: { addresses: user.addresses } });
 });
@@ -43,4 +45,14 @@ const deleteAddress = asyncHandler(async (req, res) => {
   await user.save();
   res.json({ success: true, message: "Address deleted", data: { addresses: user.addresses } });
 });
-module.exports = { me, updateMe, listAddresses, addAddress, updateAddress, deleteAddress };
+const changePassword = asyncHandler(async (req, res) => {
+  const { currentPassword, newPassword } = req.validated.body;
+  const user = await User.findById(req.user.id).select("+passwordHash +refreshSessions");
+  if (!(await bcrypt.compare(currentPassword, user.passwordHash))) throw new ApiError(400, "Current password is incorrect");
+  user.passwordHash = await bcrypt.hash(newPassword, env.BCRYPT_SALT_ROUNDS);
+  user.tokenVersion += 1;
+  user.refreshSessions = [];
+  await user.save();
+  res.json({ success: true, message: "Password changed. Please log in again." });
+});
+module.exports = { changePassword, me, updateMe, listAddresses, addAddress, updateAddress, deleteAddress };

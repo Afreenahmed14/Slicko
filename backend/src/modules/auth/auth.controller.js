@@ -1,5 +1,7 @@
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
+const crypto = require("crypto");
+const mailer = require("../../utils/mailer");
 const User = require("../users/user.model");
 const env = require("../../config/env");
 const ApiError = require("../../utils/apiError");
@@ -34,7 +36,7 @@ const register = asyncHandler(async (req, res) => {
   res.status(201).json({ success: true, message: "Account created", data: session });
 });
 const login = asyncHandler(async (req, res) => {
-  const user = await User.findOne({ email: req.body.email.toLowerCase() }).select("+passwordHash +refreshSessions");
+  const user = await User.findOne({ email: req.body.email.toLowerCase(), role: { $in: ["customer", "delivery", "admin", "support"] } }).select("+passwordHash +refreshSessions");
   if (!user || !(await bcrypt.compare(req.body.password, user.passwordHash))) throw new ApiError(401, "Invalid email or password");
   if (!user.isActive) throw new ApiError(403, "This account is inactive");
   const session = await issueSession(user, req, res);
@@ -83,4 +85,26 @@ const logoutAll = asyncHandler(async (req, res) => {
   clearRefreshCookie(res);
   res.json({ success: true, message: "All sessions logged out" });
 });
-module.exports = { register, login, refresh, logout, logoutAll };
+const forgotPassword = asyncHandler(async (req, res) => {
+  if (!mailer.isConfigured()) throw new ApiError(503, "Password recovery email is not configured");
+  const user = await User.findOne({ email: req.validated.body.email.toLowerCase(), isActive: true });
+  if (user) {
+    const token = crypto.randomBytes(32).toString("hex");
+    await User.updateOne({ _id: user._id }, { $set: { passwordResetTokenHash: hashToken(token), passwordResetExpiresAt: new Date(Date.now() + 30 * 60 * 1000) } });
+    // Not awaited, so response timing does not reveal whether the account exists.
+    mailer.sendPasswordReset(user.email, token).catch(error => console.error("Password reset email failed:", error.message));
+  }
+  res.json({ success: true, message: "If an account exists for this email, a reset link has been sent" });
+});
+const resetPassword = asyncHandler(async (req, res) => {
+  const { token, password } = req.validated.body;
+  const passwordHash = await bcrypt.hash(password, env.BCRYPT_SALT_ROUNDS);
+  // Single atomic update makes the token one-time use.
+  const user = await User.findOneAndUpdate(
+    { passwordResetTokenHash: hashToken(token), passwordResetExpiresAt: { $gt: new Date() }, isActive: true },
+    { $set: { passwordHash, refreshSessions: [] }, $unset: { passwordResetTokenHash: 1, passwordResetExpiresAt: 1 }, $inc: { tokenVersion: 1 } });
+  if (!user) throw new ApiError(400, "Reset link is invalid or has expired");
+  clearRefreshCookie(res);
+  res.json({ success: true, message: "Password reset. Please log in." });
+});
+module.exports = { forgotPassword, resetPassword, register, login, refresh, logout, logoutAll, issueSession };

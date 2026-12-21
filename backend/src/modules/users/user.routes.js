@@ -10,4 +10,5 @@ router.get("/me/addresses", controller.listAddresses);
 router.post("/me/addresses", validate(schemas.addAddress), controller.addAddress);
 router.patch("/me/addresses/:addressId", validate(schemas.updateAddress), controller.updateAddress);
 router.delete("/me/addresses/:addressId", controller.deleteAddress);
+router.post("/me/password", validate(schemas.changePassword), controller.changePassword);
 module.exports = router;

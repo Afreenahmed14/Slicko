@@ -67,3 +67,31 @@ Refresh token is returned in a secure, HttpOnly cookie. In local HTTP developmen
 - Refresh tokens are stored only as SHA-256 hashes in the database and are rotated on refresh.
 - This is Phase 1, not the complete marketplace. Payment, courier, seller, catalogue/product, order and return modules are scheduled for later phases.
 - Before production: configure HTTPS, allowed origins, secrets, backups, monitoring, email verification and password reset provider.
+
+
+## Product catalogue and Cloudinary (Stage 1)
+
+Install dependencies with `npm install`.
+
+Add the Cloudinary values to `.env` (never commit `.env`):
+- `CLOUDINARY_CLOUD_NAME`
+- `CLOUDINARY_API_KEY`
+- `CLOUDINARY_API_SECRET`
+
+Public customer endpoints:
+- `GET /api/v1/products`
+- `GET /api/v1/products/:productId`
+- `GET /api/v1/categories`
+
+Seller/admin endpoints (Bearer access token required):
+- `POST /api/v1/products` (multipart/form-data; images field can contain up to 8 files)
+- `PATCH /api/v1/products/:productId`
+- `DELETE /api/v1/products/:productId` (soft delete)
+- `POST /api/v1/products/:productId/images` (multipart/form-data, images field)
+- `DELETE /api/v1/products/:productId/images (JSON body: { "publicId": "..." })`
+
+Product list query parameters:
+`search`, `category`, `brand`, `minPrice`, `maxPrice`, `inStock=true`, `featured=true`, `sort=newest|price_asc|price_desc|name_asc|popular`, `page`, `limit`.
+
+Image constraints: JPG, PNG, WEBP or AVIF; 5 MB per file; max 8 images per product.
+The API uploads image buffers to Cloudinary. MongoDB stores secure image URLs and Cloudinary public IDs, not image binaries.

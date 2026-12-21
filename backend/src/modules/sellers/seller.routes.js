@@ -1,0 +1,14 @@
+const router = require("express").Router();
+const controller = require("./seller.controller");
+const storeController = require("./seller.store.controller");
+const validate = require("../../middleware/validate");
+const { protect, authorize } = require("../../middleware/auth");
+const { registerSchema, loginSchema, updateStoreSchema } = require("./seller.validation");
+const rateLimit = require("express-rate-limit");
+const strict = rateLimit({ windowMs: 15 * 60 * 1000, limit: 10, standardHeaders: "draft-7", legacyHeaders: false, skip: () => process.env.NODE_ENV === "test" });
+router.post("/register", strict, validate(registerSchema), controller.register);
+router.post("/login", strict, validate(loginSchema), controller.login);
+router.get("/me", protect, authorize("seller"), controller.me);
+router.get("/store", protect, authorize("seller"), storeController.getStore);
+router.patch("/store", protect, authorize("seller"), validate(updateStoreSchema), storeController.updateStore);
+module.exports = router;
