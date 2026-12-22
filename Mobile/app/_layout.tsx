@@ -27,6 +27,9 @@ export default function RootLayout() {
         <Stack.Screen name="welcome" />
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="search" options={{ animation: 'slide_from_right', gestureEnabled: true }} />
+        <Stack.Screen name="login" options={{ animation: 'slide_from_right', gestureEnabled: true }} />
+        <Stack.Screen name="profile/edit-profile" options={{ animation: 'slide_from_right', gestureEnabled: true }} />
+        <Stack.Screen name="profile/[slug]" options={{ animation: 'slide_from_right', gestureEnabled: true }} />
         <Stack.Screen name="product/[id]" options={{ animation: 'slide_from_right', gestureEnabled: true }} />
         <Stack.Screen name="reel/[id]" options={{ animation: 'slide_from_bottom', gestureEnabled: true }} />
         <Stack.Screen name="combo/[reelId]" options={{ animation: 'slide_from_right', gestureEnabled: true }} />

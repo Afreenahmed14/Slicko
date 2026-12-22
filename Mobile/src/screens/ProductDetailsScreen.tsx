@@ -1,17 +1,23 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { CheckCircle, CloudSlash, Prohibit, WarningCircle } from 'phosphor-react-native';
+import { CheckCircle, CloudSlash, Prohibit, Star, WarningCircle } from 'phosphor-react-native';
 import { ComponentRef, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View, NativeSyntheticEvent, NativeScrollEvent } from 'react-native';
 import Animated, { FadeInDown, FadeOutDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { SimilarSheet } from '../components/profile/SimilarSheet';
+import { ProductActions } from '../components/productDetails/ProductActions';
 import { ColourSelector } from '../components/productDetails/ColourSelector';
 import { DeliveryInformation } from '../components/productDetails/DeliveryInformation';
 import { GalleryHandle, ProductGallery } from '../components/productDetails/ProductGallery';
 import { HeaderHandle, ProductHeader } from '../components/productDetails/ProductHeader';
 import { ProductOverview } from '../components/productDetails/ProductOverview';
 import { ProductPurchaseBar } from '../components/productDetails/ProductPurchaseBar';
-import { CompleteTheLook, RecentlyViewed, SimilarProducts } from '../components/productDetails/ProductRails';
+import { MoreLikeThis } from '../components/productDetails/MoreLikeThis';
+import { PeopleAlsoViewed } from '../components/productDetails/PeopleAlsoViewed';
+import { CompleteTheLook, RecentlyViewed } from '../components/productDetails/ProductRails';
+import { SimilarProductsGrid } from '../components/productDetails/SimilarProductsGrid';
+import { SimilarStrip } from '../components/productDetails/SimilarStrip';
 import { ProductReviews } from '../components/productDetails/ProductReviews';
 import { ProductSpecifications } from '../components/productDetails/ProductSpecifications';
 import { FlightHandle, ProductToCartAnimation } from '../components/productDetails/ProductToCartAnimation';
@@ -70,12 +76,15 @@ export default function ProductDetailsScreen() {
   const [toast, setToast] = useState<Toast>(null);
   const [scrolled, setScrolled] = useState(false);
   const [lower, setLower] = useState(false);
+  const [sheet, setSheet] = useState(false);
   const busyRef = useRef(false);
   const galleryRef = useRef<GalleryHandle>(null);
   const headerRef = useRef<HeaderHandle>(null);
   const flightRef = useRef<FlightHandle>(null);
   const scrollRef = useRef<ComponentRef<typeof ScrollView>>(null);
   const sizeY = useRef(0);
+  const similarY = useRef(0);
+  const wantSimilar = useRef(false);
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Defaults once the product arrives: first colour that has stock.
@@ -161,6 +170,16 @@ export default function ProductDetailsScreen() {
     }
   }, [product, colour, size, price, images, hint, show, insets.top]);
 
+  /** "More Like This": make sure the lower sections exist, then glide down to the related products. */
+  const goSimilar = useCallback(() => {
+    wantSimilar.current = true;
+    setLower(true);
+    if (similarY.current > 0) {
+      wantSimilar.current = false;
+      scrollRef.current?.scrollTo({ y: Math.max(0, similarY.current - 90), animated: true });
+    }
+  }, []);
+
   const onScroll = useCallback((e: NativeSyntheticEvent<NativeScrollEvent>) => {
     const y = e.nativeEvent.contentOffset.y;
     setScrolled((s) => (s ? y > 220 : y > 260));
@@ -204,7 +223,21 @@ export default function ProductDetailsScreen() {
           loading={loading}
           topInset={insets.top}
           resetKey={`${id}:${colourId ?? ''}:${product ? 1 : 0}`}
+          overlay={product ? (
+            <View style={{ alignItems: 'flex-end', gap: 8 }}>
+              <MoreLikeThis onPress={goSimilar} scrolled={scrolled} />
+              {product.rating ? (
+                <View style={[styles.rate, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+                  <Text style={[styles.rateText, { color: colors.textPrimary }]}>{product.rating.toFixed(1)}</Text>
+                  <Star size={13} weight="fill" color="#FF5A00" />
+                  {product.reviewCount ? <><View style={[styles.rateDivider, { backgroundColor: colors.border }]} /><Text style={[styles.rateText, { color: colors.textSecondary, fontWeight: '600' }]}>{product.reviewCount}</Text></> : null}
+                </View>
+              ) : null}
+            </View>
+          ) : undefined}
         />
+        {product ? <ProductActions id={product.id} name={product.name} onSimilar={() => setSheet(true)} getPhotoRect={() => galleryRef.current?.measure() ?? Promise.resolve(null)} /> : null}
+        {product ? <SimilarStrip productId={product.id} category={product.category} current={{ imageUrl: images[0] ?? hint?.imageUrl ?? null, imageKey: images.length ? undefined : hint?.imageKey }} /> : null}
 
         {loading ? (
           <View style={{ paddingHorizontal: GUTTER, paddingTop: 20, gap: 12 }}>
@@ -230,8 +263,19 @@ export default function ProductDetailsScreen() {
               <>
                 <ProductReviews productId={product.id} />
                 <CompleteTheLook productId={product.id} category={product.category} />
-                <SimilarProducts productId={product.id} category={product.category} />
+                <View
+                  onLayout={(e) => {
+                    similarY.current = e.nativeEvent.layout.y;
+                    if (wantSimilar.current) {
+                      wantSimilar.current = false;
+                      scrollRef.current?.scrollTo({ y: Math.max(0, similarY.current - 90), animated: true });
+                    }
+                  }}
+                >
+                  <SimilarProductsGrid productId={product.id} category={product.category} subtitle="Related styles you might like" />
+                </View>
                 <RecentlyViewed currentId={product.id} />
+                <PeopleAlsoViewed currentId={product.id} />
               </>
             ) : <Skeleton style={{ height: 220, marginHorizontal: GUTTER, marginTop: 30 }} />}
           </>
@@ -256,6 +300,7 @@ export default function ProductDetailsScreen() {
         </View>
       ) : <ProductPurchaseBar onAdd={() => purchase('add')} onBuy={() => purchase('buy')} busy={busy} soldOut={allOut} />}
       <ProductToCartAnimation ref={flightRef} />
+      <SimilarSheet similar={sheet && product ? { id: product.id, name: product.name, category: product.category } : null} onClose={() => setSheet(false)} />
     </View>
   );
 }
@@ -267,5 +312,8 @@ const styles = StyleSheet.create({
   previewOnlyText: { fontSize: 12, textAlign: 'center', lineHeight: 17 },
   offline: { marginHorizontal: GUTTER, marginBottom: 8, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 12 },
   offlineText: { color: '#fff', fontWeight: '700', fontSize: 12.5, textAlign: 'center' },
+  rate: { flexDirection: 'row', alignItems: 'center', gap: 5, borderRadius: 10, borderWidth: StyleSheet.hairlineWidth * 2, paddingHorizontal: 10, paddingVertical: 5 },
+  rateText: { fontSize: 13, fontWeight: '800' },
+  rateDivider: { width: 1, height: 14 },
   toast: { position: 'absolute', alignSelf: 'center', maxWidth: '92%', flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 22, borderWidth: 1, zIndex: 40 },
 });

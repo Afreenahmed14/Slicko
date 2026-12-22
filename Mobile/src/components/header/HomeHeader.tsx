@@ -7,6 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useTheme } from '../../theme/theme';
 import { wishlistStore } from '../../store/persistedSet';
+import { WishlistTarget } from '../wishlist/WishlistFlight';
 import { PressableScale } from '../common/PressableScale';
 import { Logo } from '../common/Logo';
 import { LocationSelector } from './LocationSelector';
@@ -71,7 +72,9 @@ export function HomeHeader({ scrollY }: Props) {
             <View style={styles.logoRow}>
               <Logo width={132} transparent />
               <View style={styles.actions}>
-                <HeaderIcon icon={Heart} label={wished.length ? `Wishlist, ${wished.length} saved` : 'Wishlist'} dot={wished.length > 0} onPress={() => router.navigate('/wishlist')} />
+                <WishlistTarget>
+                  <HeaderIcon icon={Heart} label={wished.length ? `Wishlist, ${wished.length} saved` : 'Wishlist'} dot={wished.length > 0} onPress={() => router.navigate('/wishlist')} />
+                </WishlistTarget>
                 <HeaderIcon icon={Bell} label="Notifications" onPress={() => router.push('/notifications')} />
               </View>
             </View>

@@ -64,6 +64,7 @@ export function createPersistedSet(key: string, opts: { ordered?: boolean; max?:
   return api;
 }
 
+export const sharedStore = createPersistedSet('slicko.shared', { ordered: true });
 export const wishlistStore = createPersistedSet('slicko.wishlist');
 export const savedInspirationStore = createPersistedSet('slicko.savedInspiration');
 export const notifyMeStore = createPersistedSet('slicko.notifyMe');

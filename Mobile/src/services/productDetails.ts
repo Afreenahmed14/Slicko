@@ -150,6 +150,9 @@ export async function getSimilarProducts(productId: string, category?: string): 
   if (!__DEV__) throw new ApiError('NOT_CONFIGURED', 'API not configured');
   const all = await getDemoFashionProducts().catch(() => mockRecommendations);
   const slug = (category ?? '').toLowerCase().replace(/ /g, '-');
+  // Related means the same kind of item first (e.g. other kurtas), then the same group (other clothing). Never unrelated pieces.
   const same = all.filter((p) => p.id !== productId && p.category === slug);
-  return (same.length ? same : all.filter((p) => p.id !== productId)).slice(0, 12);
+  const group = all.find((p) => p.category === slug)?.slot;
+  const kin = group ? all.filter((p) => p.id !== productId && p.category !== slug && p.slot === group) : [];
+  return [...same, ...kin].slice(0, 12);
 }

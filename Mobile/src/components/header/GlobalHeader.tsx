@@ -12,6 +12,7 @@ import { wishlistStore } from '../../store/persistedSet';
 import { elevation, useTheme } from '../../theme/theme';
 import { Logo } from '../common/Logo';
 import { PressableScale } from '../common/PressableScale';
+import { WishlistTarget } from '../wishlist/WishlistFlight';
 import { LocationSelector } from './LocationSelector';
 
 /** Floating glass pill: logo row (40) + location row (34) + padding. */
@@ -69,12 +70,14 @@ export function GlobalHeader() {
           <View style={styles.logoRow}>
             <Logo width={108} transparent />
             <View style={styles.actions}>
-              <HeaderIcon
-                icon={Heart}
-                filled={wished.length > 0}
-                label={wished.length ? `Wishlist, ${wished.length} saved` : 'Wishlist'}
-                onPress={() => router.navigate('/wishlist')}
-              />
+              <WishlistTarget>
+                <HeaderIcon
+                  icon={Heart}
+                  filled={wished.length > 0}
+                  label={wished.length ? `Wishlist, ${wished.length} saved` : 'Wishlist'}
+                  onPress={() => router.navigate('/wishlist')}
+                />
+              </WishlistTarget>
               <HeaderIcon
                 icon={Bell}
                 dot={unread > 0}

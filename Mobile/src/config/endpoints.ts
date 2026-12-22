@@ -7,6 +7,12 @@
 const e = (key: string, fallback: string) => process.env[`EXPO_PUBLIC_ENDPOINT_${key}`] ?? fallback;
 
 export const ENDPOINTS = {
+  profile: {
+    orders: e('MY_ORDERS', '/orders'),
+    balance: e('BALANCE', '/wallet/balance'),
+    payLater: e('PAYLATER', '/paylater'),
+    payLaterActivate: e('PAYLATER_ACTIVATE', '/paylater/activate'),
+  },
   cart: {
     get: e('CART_GET', '/cart'),
     addItem: e('CART_ADD', '/cart/items'),

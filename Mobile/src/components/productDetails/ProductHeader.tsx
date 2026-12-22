@@ -9,6 +9,7 @@ import * as Haptics from 'expo-haptics';
 import { useCartCount } from '../../hooks/useCartCount';
 import { cartUi } from '../../store/cartUi';
 import { wishlistStore } from '../../store/persistedSet';
+import { useWishlistFlight, WishlistTarget } from '../wishlist/WishlistFlight';
 import { useTheme } from '../../theme/theme';
 import { CartBadge } from '../cart/CartBadge';
 
@@ -33,6 +34,7 @@ export const ProductHeader = forwardRef<HeaderHandle, Props>(function ProductHea
   const { bounce } = cartUi.use();
   const bagRef = useRef<ComponentRef<typeof View>>(null);
   const heart = useSharedValue(1);
+  const flight = useWishlistFlight();
   const bag = useSharedValue(1);
   const lastBounce = useRef(bounce);
 
@@ -51,6 +53,7 @@ export const ProductHeader = forwardRef<HeaderHandle, Props>(function ProductHea
   const toggle = () => {
     if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
     wishlistStore.toggle(productId);
+    if (!saved) flight.play(); // heart pops and flies (or bursts, when no wishlist icon is on this screen)
     heart.value = withSequence(withSpring(1.5, { damping: 4, stiffness: 520 }), withSpring(0.9, { damping: 6 }), withSpring(1, { damping: 10 }));
   };
   const share = () => Share.share({ message: `${name} on SLICKO` }).catch(() => {});
@@ -63,9 +66,11 @@ export const ProductHeader = forwardRef<HeaderHandle, Props>(function ProductHea
         <Text numberOfLines={1} style={[typography.caption, { flex: 1, textAlign: 'center', color: colors.textSecondary, marginHorizontal: 8 }]}>{breadcrumb ?? ''}</Text>
         <View style={styles.actions}>
           <Glass onPress={share} label="Share product"><ShareNetwork size={19} color={colors.textPrimary} /></Glass>
-          <Glass onPress={toggle} label={saved ? 'Remove from wishlist' : 'Add to wishlist'} selected={saved}>
-            <Animated.View style={heartStyle}><Heart size={20} weight={saved ? 'fill' : 'regular'} color={saved ? colors.accent : colors.textPrimary} /></Animated.View>
-          </Glass>
+          <WishlistTarget>
+            <Glass onPress={toggle} label={saved ? 'Remove from wishlist' : 'Add to wishlist'} selected={saved}>
+              <View ref={flight.sourceRef} collapsable={false}><Animated.View style={heartStyle}><Heart size={20} weight={saved ? 'fill' : 'regular'} color={saved ? colors.accent : colors.textPrimary} /></Animated.View></View>
+            </Glass>
+          </WishlistTarget>
           <Glass onPress={() => router.navigate('/cart')} label={`Open bag, ${count} items`}>
             <View ref={bagRef} collapsable={false}>
               <Animated.View style={bagStyle}>
@@ -76,6 +81,7 @@ export const ProductHeader = forwardRef<HeaderHandle, Props>(function ProductHea
           </Glass>
         </View>
       </View>
+      {flight.layer}
     </Animated.View>
   );
 });
