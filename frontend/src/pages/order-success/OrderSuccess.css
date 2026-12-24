@@ -1,0 +1,118 @@
+/* SLICKO Order Success — Cinematic Confirmation */
+.slk-success-page {
+  min-height: calc(100svh - 140px);
+  display: grid;
+  place-items: center;
+  padding-block: 48px;
+}
+
+.slk-success-card {
+  width: 100%;
+  max-width: 640px;
+  padding: clamp(32px, 5vw, 52px);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.slk-success-emblem {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 22px;
+  display: grid;
+  place-items: center;
+}
+.slk-success-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px dashed var(--slicko-orange);
+  opacity: 0.6;
+}
+.slk-success-badge {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--slicko-midnight);
+  color: var(--slicko-orange);
+  border: 2px solid var(--slicko-orange);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 14px 30px rgba(232, 117, 50, 0.22);
+}
+
+.slk-success-card h1 {
+  font-family: var(--display);
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 500;
+  margin: 10px 0 12px;
+  color: var(--slk-text);
+}
+.slk-success-card h1 em {
+  color: var(--slicko-orange) !important;
+  -webkit-text-fill-color: var(--slicko-orange) !important;
+}
+.slk-success-card > p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--slk-text-muted);
+  max-width: 44ch;
+  margin: 0 auto 28px;
+}
+
+.slk-success-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+  padding: 22px 24px;
+  border-radius: 4px;
+  background: var(--slk-surface-alt);
+  border: 1px solid var(--slk-border);
+  text-align: left;
+  margin-bottom: 22px;
+}
+.slk-success-meta span {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--slk-text-muted);
+  margin-bottom: 4px;
+}
+.slk-success-meta b {
+  font-size: 15px;
+  color: var(--slk-text);
+  overflow-wrap: anywhere;
+}
+
+.slk-success-perks {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 28px;
+  font-size: 12px;
+  color: var(--slk-text-muted);
+}
+.slk-success-perks span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.slk-success-perks svg { color: var(--slicko-orange); }
+
+.slk-success-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.slk-success-actions .btn {
+  min-width: 200px;
+}
+
+@media (max-width: 560px) {
+  .slk-success-meta { grid-template-columns: 1fr; }
+  .slk-success-actions .btn { width: 100%; }
+}

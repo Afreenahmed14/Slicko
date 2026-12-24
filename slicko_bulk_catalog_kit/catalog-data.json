@@ -1,0 +1,2206 @@
+{
+  "categories": [
+    {
+      "name": "Men's Clothing",
+      "slug": "mens-clothing",
+      "type": "category",
+      "description": "Clothing and essentials for men.",
+      "showOnHomepage": true,
+      "displayOrder": 1
+    },
+    {
+      "name": "Women's Clothing",
+      "slug": "womens-clothing",
+      "type": "category",
+      "description": "Clothing and essentials for women.",
+      "showOnHomepage": true,
+      "displayOrder": 2
+    },
+    {
+      "name": "Kids & Baby",
+      "slug": "kids-baby",
+      "type": "category",
+      "description": "Clothing and essentials for kids and babies.",
+      "showOnHomepage": true,
+      "displayOrder": 3
+    },
+    {
+      "name": "Footwear & Shoes",
+      "slug": "footwear-shoes",
+      "type": "category",
+      "description": "Shoes and everyday footwear.",
+      "showOnHomepage": true,
+      "displayOrder": 4
+    },
+    {
+      "name": "Bags & Luggage",
+      "slug": "bags-luggage",
+      "type": "category",
+      "description": "Bags, backpacks and travel essentials.",
+      "showOnHomepage": true,
+      "displayOrder": 5
+    },
+    {
+      "name": "Watches",
+      "slug": "watches",
+      "type": "category",
+      "description": "Everyday and occasion watches.",
+      "showOnHomepage": true,
+      "displayOrder": 6
+    },
+    {
+      "name": "Accessories",
+      "slug": "accessories",
+      "type": "category",
+      "description": "Fashion accessories and add-ons.",
+      "showOnHomepage": true,
+      "displayOrder": 7
+    },
+    {
+      "name": "Beauty & Personal Care",
+      "slug": "beauty-personal-care",
+      "type": "category",
+      "description": "Beauty and personal care products.",
+      "showOnHomepage": true,
+      "displayOrder": 8
+    },
+    {
+      "name": "Home & Living",
+      "slug": "home-living",
+      "type": "category",
+      "description": "Useful home and lifestyle products.",
+      "showOnHomepage": true,
+      "displayOrder": 9
+    },
+    {
+      "name": "Sportswear",
+      "slug": "sportswear",
+      "type": "category",
+      "description": "Activewear and sports essentials.",
+      "showOnHomepage": true,
+      "displayOrder": 10
+    },
+    {
+      "name": "Ethnic Wear",
+      "slug": "ethnic-wear",
+      "type": "category",
+      "description": "Traditional and occasion wear.",
+      "showOnHomepage": true,
+      "displayOrder": 11
+    },
+    {
+      "name": "Winterwear",
+      "slug": "winterwear",
+      "type": "category",
+      "description": "Warm layers and cold-weather essentials.",
+      "showOnHomepage": true,
+      "displayOrder": 12
+    },
+    {
+      "name": "Rainwear",
+      "slug": "rainwear",
+      "type": "category",
+      "description": "Rain-ready clothing and accessories.",
+      "showOnHomepage": true,
+      "displayOrder": 13
+    },
+    {
+      "name": "Denim",
+      "slug": "denim",
+      "type": "category",
+      "description": "Denim clothing and essentials.",
+      "showOnHomepage": true,
+      "displayOrder": 14
+    },
+    {
+      "name": "Jewellery",
+      "slug": "jewellery",
+      "type": "category",
+      "description": "Fashion jewellery and accessories.",
+      "showOnHomepage": true,
+      "displayOrder": 15
+    },
+    {
+      "name": "New Arrivals",
+      "slug": "new-arrivals",
+      "type": "collection",
+      "description": "Fresh additions to SLICKO.",
+      "showOnHomepage": true,
+      "displayOrder": 16
+    },
+    {
+      "name": "Winter Collection",
+      "slug": "winter-collection",
+      "type": "collection",
+      "description": "Layering and warm-weather protection for winter.",
+      "showOnHomepage": true,
+      "displayOrder": 17
+    },
+    {
+      "name": "Monsoon Collection",
+      "slug": "monsoon-collection",
+      "type": "collection",
+      "description": "Rain-ready essentials for monsoon days.",
+      "showOnHomepage": true,
+      "displayOrder": 18
+    },
+    {
+      "name": "Summer Collection",
+      "slug": "summer-collection",
+      "type": "collection",
+      "description": "Lightweight pieces for warm days.",
+      "showOnHomepage": true,
+      "displayOrder": 19
+    },
+    {
+      "name": "Men's Collection",
+      "slug": "mens-collection",
+      "type": "collection",
+      "description": "Curated picks for men.",
+      "showOnHomepage": true,
+      "displayOrder": 20
+    },
+    {
+      "name": "Women's Collection",
+      "slug": "womens-collection",
+      "type": "collection",
+      "description": "Curated picks for women.",
+      "showOnHomepage": true,
+      "displayOrder": 21
+    },
+    {
+      "name": "Casual Collection",
+      "slug": "casual-collection",
+      "type": "collection",
+      "description": "Easy everyday styles.",
+      "showOnHomepage": true,
+      "displayOrder": 22
+    },
+    {
+      "name": "Festival Collection",
+      "slug": "festival-collection",
+      "type": "collection",
+      "description": "Festive and celebration-ready styles.",
+      "showOnHomepage": true,
+      "displayOrder": 23
+    },
+    {
+      "name": "Office & Workwear",
+      "slug": "office-workwear",
+      "type": "collection",
+      "description": "Polished looks for work and business casual.",
+      "showOnHomepage": true,
+      "displayOrder": 24
+    },
+    {
+      "name": "Party & Occasion",
+      "slug": "party-occasion",
+      "type": "collection",
+      "description": "Statement styles for nights and events.",
+      "showOnHomepage": true,
+      "displayOrder": 25
+    }
+  ],
+  "products": [
+    {
+      "name": "Classic Cotton Crew T-Shirt",
+      "slug": "classic-cotton-crew-t-shirt-001",
+      "description": "Classic Cotton Crew T-Shirt from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 672,
+      "compareAtPrice": 840,
+      "stock": 17,
+      "sku": "SLK-MENS-001",
+      "tags": [
+        "festival",
+        "mens-clothing",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Textured Polo T-Shirt",
+      "slug": "textured-polo-t-shirt-002",
+      "description": "Textured Polo T-Shirt from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 845,
+      "compareAtPrice": 1056,
+      "stock": 24,
+      "sku": "SLK-MENS-002",
+      "tags": [
+        "mens-clothing",
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Relaxed Fit Oxford Shirt",
+      "slug": "relaxed-fit-oxford-shirt-003",
+      "description": "Relaxed Fit Oxford Shirt from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 1018,
+      "compareAtPrice": 1272,
+      "stock": 31,
+      "sku": "SLK-MENS-003",
+      "tags": [
+        "mens-clothing",
+        "mens-collection",
+        "new-arrivals",
+        "party-occasion",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Slim Fit Casual Shirt",
+      "slug": "slim-fit-casual-shirt-004",
+      "description": "Slim Fit Casual Shirt from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 1191,
+      "compareAtPrice": 1488,
+      "stock": 38,
+      "sku": "SLK-MENS-004",
+      "tags": [
+        "casual",
+        "mens-clothing",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Cotton Hoodie",
+      "slug": "everyday-cotton-hoodie-005",
+      "description": "Everyday Cotton Hoodie from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 1364,
+      "compareAtPrice": 1705,
+      "stock": 45,
+      "sku": "SLK-MENS-005",
+      "tags": [
+        "festival",
+        "mens-clothing",
+        "mens-collection",
+        "new-arrivals",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Lightweight Zip Jacket",
+      "slug": "lightweight-zip-jacket-006",
+      "description": "Lightweight Zip Jacket from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 1537,
+      "compareAtPrice": 1921,
+      "stock": 52,
+      "sku": "SLK-MENS-006",
+      "tags": [
+        "mens-clothing",
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Straight Fit Chinos",
+      "slug": "straight-fit-chinos-007",
+      "description": "Straight Fit Chinos from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 1710,
+      "compareAtPrice": 2137,
+      "stock": 59,
+      "sku": "SLK-MENS-007",
+      "tags": [
+        "mens-clothing",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "party-occasion"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Tapered Jogger Pants",
+      "slug": "tapered-jogger-pants-008",
+      "description": "Tapered Jogger Pants from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 1883,
+      "compareAtPrice": 2353,
+      "stock": 66,
+      "sku": "SLK-MENS-008",
+      "tags": [
+        "casual",
+        "mens-clothing",
+        "mens-collection",
+        "new-arrivals",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Regular Fit Denim Jeans",
+      "slug": "regular-fit-denim-jeans-009",
+      "description": "Regular Fit Denim Jeans from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 2056,
+      "compareAtPrice": 2570,
+      "stock": 12,
+      "sku": "SLK-MENS-009",
+      "tags": [
+        "festival",
+        "mens-clothing",
+        "mens-collection",
+        "new-arrivals",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Linen Blend Casual Shirt",
+      "slug": "linen-blend-casual-shirt-010",
+      "description": "Linen Blend Casual Shirt from Northline. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Northline",
+      "categorySlug": "mens-clothing",
+      "price": 2229,
+      "compareAtPrice": 2786,
+      "stock": 19,
+      "sku": "SLK-MENS-010",
+      "tags": [
+        "mens-clothing",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "office-workwear"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Ribbed Top",
+      "slug": "everyday-ribbed-top-011",
+      "description": "Everyday Ribbed Top from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 2402,
+      "compareAtPrice": 3002,
+      "stock": 26,
+      "sku": "SLK-WOMENS-011",
+      "tags": [
+        "new-arrivals",
+        "party-occasion",
+        "summer",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Floral Printed Midi Dress",
+      "slug": "floral-printed-midi-dress-012",
+      "description": "Floral Printed Midi Dress from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 2575,
+      "compareAtPrice": 3218,
+      "stock": 33,
+      "sku": "SLK-WOMENS-012",
+      "tags": [
+        "casual",
+        "new-arrivals",
+        "winter",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Relaxed Fit Co-ord Set",
+      "slug": "relaxed-fit-co-ord-set-013",
+      "description": "Relaxed Fit Co-ord Set from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 2748,
+      "compareAtPrice": 3435,
+      "stock": 40,
+      "sku": "SLK-WOMENS-013",
+      "tags": [
+        "festival",
+        "monsoon",
+        "new-arrivals",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Classic Straight Kurta",
+      "slug": "classic-straight-kurta-014",
+      "description": "Classic Straight Kurta from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 2921,
+      "compareAtPrice": 3651,
+      "stock": 47,
+      "sku": "SLK-WOMENS-014",
+      "tags": [
+        "new-arrivals",
+        "office-workwear",
+        "summer",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Pleated Wide Leg Trousers",
+      "slug": "pleated-wide-leg-trousers-015",
+      "description": "Pleated Wide Leg Trousers from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 3094,
+      "compareAtPrice": 3867,
+      "stock": 54,
+      "sku": "SLK-WOMENS-015",
+      "tags": [
+        "new-arrivals",
+        "party-occasion",
+        "winter",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Cotton Casual Shirt",
+      "slug": "cotton-casual-shirt-016",
+      "description": "Cotton Casual Shirt from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 3267,
+      "compareAtPrice": 4083,
+      "stock": 61,
+      "sku": "SLK-WOMENS-016",
+      "tags": [
+        "casual",
+        "monsoon",
+        "new-arrivals",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Soft Knit Cardigan",
+      "slug": "soft-knit-cardigan-017",
+      "description": "Soft Knit Cardigan from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 3440,
+      "compareAtPrice": 4300,
+      "stock": 68,
+      "sku": "SLK-WOMENS-017",
+      "tags": [
+        "festival",
+        "new-arrivals",
+        "summer",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Printed Wrap Dress",
+      "slug": "printed-wrap-dress-018",
+      "description": "Printed Wrap Dress from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 3613,
+      "compareAtPrice": 4516,
+      "stock": 14,
+      "sku": "SLK-WOMENS-018",
+      "tags": [
+        "new-arrivals",
+        "office-workwear",
+        "winter",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "High Rise Straight Jeans",
+      "slug": "high-rise-straight-jeans-019",
+      "description": "High Rise Straight Jeans from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 3786,
+      "compareAtPrice": 4732,
+      "stock": 21,
+      "sku": "SLK-WOMENS-019",
+      "tags": [
+        "monsoon",
+        "new-arrivals",
+        "party-occasion",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Tunic Top",
+      "slug": "everyday-tunic-top-020",
+      "description": "Everyday Tunic Top from Mira & Co. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Mira & Co",
+      "categorySlug": "womens-clothing",
+      "price": 3959,
+      "compareAtPrice": 4948,
+      "stock": 28,
+      "sku": "SLK-WOMENS-020",
+      "tags": [
+        "casual",
+        "new-arrivals",
+        "summer",
+        "womens-clothing",
+        "womens-collection"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Kids Cotton Graphic T-Shirt",
+      "slug": "kids-cotton-graphic-t-shirt-021",
+      "description": "Kids Cotton Graphic T-Shirt from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 4132,
+      "compareAtPrice": 5165,
+      "stock": 35,
+      "sku": "SLK-KIDS-021",
+      "tags": [
+        "festival",
+        "kids-and-baby",
+        "new-arrivals",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Baby Soft Cotton Romper",
+      "slug": "baby-soft-cotton-romper-022",
+      "description": "Baby Soft Cotton Romper from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 4305,
+      "compareAtPrice": 5381,
+      "stock": 42,
+      "sku": "SLK-KIDS-022",
+      "tags": [
+        "kids-and-baby",
+        "monsoon",
+        "new-arrivals",
+        "office-workwear",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Kids Printed Hoodie",
+      "slug": "kids-printed-hoodie-023",
+      "description": "Kids Printed Hoodie from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 4478,
+      "compareAtPrice": 5597,
+      "stock": 49,
+      "sku": "SLK-KIDS-023",
+      "tags": [
+        "kids-and-baby",
+        "new-arrivals",
+        "party-occasion",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Toddler Jogger Set",
+      "slug": "toddler-jogger-set-024",
+      "description": "Toddler Jogger Set from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 4651,
+      "compareAtPrice": 5813,
+      "stock": 56,
+      "sku": "SLK-KIDS-024",
+      "tags": [
+        "casual",
+        "kids-and-baby",
+        "new-arrivals",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Kids Casual Shorts",
+      "slug": "kids-casual-shorts-025",
+      "description": "Kids Casual Shorts from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 4824,
+      "compareAtPrice": 6030,
+      "stock": 63,
+      "sku": "SLK-KIDS-025",
+      "tags": [
+        "festival",
+        "kids-and-baby",
+        "monsoon",
+        "new-arrivals",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Baby Everyday Sleepsuit",
+      "slug": "baby-everyday-sleepsuit-026",
+      "description": "Baby Everyday Sleepsuit from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 4997,
+      "compareAtPrice": 6246,
+      "stock": 70,
+      "sku": "SLK-KIDS-026",
+      "tags": [
+        "kids-and-baby",
+        "new-arrivals",
+        "office-workwear",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Kids Lightweight Jacket",
+      "slug": "kids-lightweight-jacket-027",
+      "description": "Kids Lightweight Jacket from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 5170,
+      "compareAtPrice": 6462,
+      "stock": 16,
+      "sku": "SLK-KIDS-027",
+      "tags": [
+        "kids-and-baby",
+        "new-arrivals",
+        "party-occasion",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Kids Festive Kurta Set",
+      "slug": "kids-festive-kurta-set-028",
+      "description": "Kids Festive Kurta Set from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 5343,
+      "compareAtPrice": 6678,
+      "stock": 23,
+      "sku": "SLK-KIDS-028",
+      "tags": [
+        "casual",
+        "kids-and-baby",
+        "monsoon",
+        "new-arrivals",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Kids Cotton Dress",
+      "slug": "kids-cotton-dress-029",
+      "description": "Kids Cotton Dress from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 5516,
+      "compareAtPrice": 6895,
+      "stock": 30,
+      "sku": "SLK-KIDS-029",
+      "tags": [
+        "festival",
+        "kids-and-baby",
+        "new-arrivals",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Kids Everyday Sneakers",
+      "slug": "kids-everyday-sneakers-030",
+      "description": "Kids Everyday Sneakers from Little Orbit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Little Orbit",
+      "categorySlug": "kids-baby",
+      "price": 5689,
+      "compareAtPrice": 7111,
+      "stock": 37,
+      "sku": "SLK-KIDS-030",
+      "tags": [
+        "kids-and-baby",
+        "new-arrivals",
+        "office-workwear",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Minimal Everyday Sneakers",
+      "slug": "minimal-everyday-sneakers-031",
+      "description": "Minimal Everyday Sneakers from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 5862,
+      "compareAtPrice": 7327,
+      "stock": 44,
+      "sku": "SLK-FOOT-031",
+      "tags": [
+        "footwear-and-shoes",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "party-occasion"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Classic Canvas Sneakers",
+      "slug": "classic-canvas-sneakers-032",
+      "description": "Classic Canvas Sneakers from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 6035,
+      "compareAtPrice": 7543,
+      "stock": 51,
+      "sku": "SLK-FOOT-032",
+      "tags": [
+        "casual",
+        "footwear-and-shoes",
+        "mens-collection",
+        "new-arrivals",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Comfort Walking Shoes",
+      "slug": "comfort-walking-shoes-033",
+      "description": "Comfort Walking Shoes from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 6208,
+      "compareAtPrice": 7760,
+      "stock": 58,
+      "sku": "SLK-FOOT-033",
+      "tags": [
+        "festival",
+        "footwear-and-shoes",
+        "mens-collection",
+        "new-arrivals",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Slide Sandals",
+      "slug": "everyday-slide-sandals-034",
+      "description": "Everyday Slide Sandals from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 6381,
+      "compareAtPrice": 7976,
+      "stock": 65,
+      "sku": "SLK-FOOT-034",
+      "tags": [
+        "footwear-and-shoes",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "office-workwear"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Casual Loafers",
+      "slug": "casual-loafers-035",
+      "description": "Casual Loafers from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 6554,
+      "compareAtPrice": 8192,
+      "stock": 11,
+      "sku": "SLK-FOOT-035",
+      "tags": [
+        "footwear-and-shoes",
+        "mens-collection",
+        "new-arrivals",
+        "party-occasion",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Lightweight Running Shoes",
+      "slug": "lightweight-running-shoes-036",
+      "description": "Lightweight Running Shoes from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 6727,
+      "compareAtPrice": 8408,
+      "stock": 18,
+      "sku": "SLK-FOOT-036",
+      "tags": [
+        "casual",
+        "footwear-and-shoes",
+        "mens-collection",
+        "new-arrivals",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Monsoon Grip Sandals",
+      "slug": "monsoon-grip-sandals-037",
+      "description": "Monsoon Grip Sandals from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 6900,
+      "compareAtPrice": 8625,
+      "stock": 25,
+      "sku": "SLK-FOOT-037",
+      "tags": [
+        "festival",
+        "footwear-and-shoes",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Classic Ballet Flats",
+      "slug": "classic-ballet-flats-038",
+      "description": "Classic Ballet Flats from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 573,
+      "compareAtPrice": 716,
+      "stock": 32,
+      "sku": "SLK-FOOT-038",
+      "tags": [
+        "footwear-and-shoes",
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Sports Trainers",
+      "slug": "everyday-sports-trainers-039",
+      "description": "Everyday Sports Trainers from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 746,
+      "compareAtPrice": 932,
+      "stock": 39,
+      "sku": "SLK-FOOT-039",
+      "tags": [
+        "footwear-and-shoes",
+        "mens-collection",
+        "new-arrivals",
+        "party-occasion",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Traditional Occasion Flats",
+      "slug": "traditional-occasion-flats-040",
+      "description": "Traditional Occasion Flats from Stride. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Stride",
+      "categorySlug": "footwear-shoes",
+      "price": 919,
+      "compareAtPrice": 1148,
+      "stock": 46,
+      "sku": "SLK-FOOT-040",
+      "tags": [
+        "casual",
+        "footwear-and-shoes",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Structured Tote",
+      "slug": "everyday-structured-tote-041",
+      "description": "Everyday Structured Tote from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 1092,
+      "compareAtPrice": 1365,
+      "stock": 53,
+      "sku": "SLK-BAGS-041",
+      "tags": [
+        "bags-and-luggage",
+        "festival",
+        "mens-collection",
+        "new-arrivals",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Compact Crossbody Bag",
+      "slug": "compact-crossbody-bag-042",
+      "description": "Compact Crossbody Bag from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 1265,
+      "compareAtPrice": 1581,
+      "stock": 60,
+      "sku": "SLK-BAGS-042",
+      "tags": [
+        "bags-and-luggage",
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Classic Laptop Backpack",
+      "slug": "classic-laptop-backpack-043",
+      "description": "Classic Laptop Backpack from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 1438,
+      "compareAtPrice": 1797,
+      "stock": 67,
+      "sku": "SLK-BAGS-043",
+      "tags": [
+        "bags-and-luggage",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "party-occasion"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Canvas Everyday Backpack",
+      "slug": "canvas-everyday-backpack-044",
+      "description": "Canvas Everyday Backpack from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 1611,
+      "compareAtPrice": 2013,
+      "stock": 13,
+      "sku": "SLK-BAGS-044",
+      "tags": [
+        "bags-and-luggage",
+        "casual",
+        "mens-collection",
+        "new-arrivals",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Quilted Shoulder Bag",
+      "slug": "quilted-shoulder-bag-045",
+      "description": "Quilted Shoulder Bag from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 1784,
+      "compareAtPrice": 2230,
+      "stock": 20,
+      "sku": "SLK-BAGS-045",
+      "tags": [
+        "bags-and-luggage",
+        "festival",
+        "mens-collection",
+        "new-arrivals",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Minimal Sling Bag",
+      "slug": "minimal-sling-bag-046",
+      "description": "Minimal Sling Bag from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 1957,
+      "compareAtPrice": 2446,
+      "stock": 27,
+      "sku": "SLK-BAGS-046",
+      "tags": [
+        "bags-and-luggage",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "office-workwear"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Weekend Travel Duffel",
+      "slug": "weekend-travel-duffel-047",
+      "description": "Weekend Travel Duffel from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 2130,
+      "compareAtPrice": 2662,
+      "stock": 34,
+      "sku": "SLK-BAGS-047",
+      "tags": [
+        "bags-and-luggage",
+        "mens-collection",
+        "new-arrivals",
+        "party-occasion",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Wallet",
+      "slug": "everyday-wallet-048",
+      "description": "Everyday Wallet from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 2303,
+      "compareAtPrice": 2878,
+      "stock": 41,
+      "sku": "SLK-BAGS-048",
+      "tags": [
+        "bags-and-luggage",
+        "casual",
+        "mens-collection",
+        "new-arrivals",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Mini Festive Potli Bag",
+      "slug": "mini-festive-potli-bag-049",
+      "description": "Mini Festive Potli Bag from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 2476,
+      "compareAtPrice": 3095,
+      "stock": 48,
+      "sku": "SLK-BAGS-049",
+      "tags": [
+        "bags-and-luggage",
+        "festival",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Water Resistant Daypack",
+      "slug": "water-resistant-daypack-050",
+      "description": "Water Resistant Daypack from CarryKind. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "CarryKind",
+      "categorySlug": "bags-luggage",
+      "price": 2649,
+      "compareAtPrice": 3311,
+      "stock": 55,
+      "sku": "SLK-BAGS-050",
+      "tags": [
+        "bags-and-luggage",
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Minimal Analog Watch",
+      "slug": "minimal-analog-watch-051",
+      "description": "Minimal Analog Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 2822,
+      "compareAtPrice": 3527,
+      "stock": 62,
+      "sku": "SLK-WATCH-051",
+      "tags": [
+        "mens-collection",
+        "new-arrivals",
+        "party-occasion",
+        "watches",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Classic Mesh Strap Watch",
+      "slug": "classic-mesh-strap-watch-052",
+      "description": "Classic Mesh Strap Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 2995,
+      "compareAtPrice": 3743,
+      "stock": 69,
+      "sku": "SLK-WATCH-052",
+      "tags": [
+        "casual",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "watches"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Silicone Watch",
+      "slug": "everyday-silicone-watch-053",
+      "description": "Everyday Silicone Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 3168,
+      "compareAtPrice": 3960,
+      "stock": 15,
+      "sku": "SLK-WATCH-053",
+      "tags": [
+        "festival",
+        "mens-collection",
+        "new-arrivals",
+        "summer",
+        "watches"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Slim Dial Dress Watch",
+      "slug": "slim-dial-dress-watch-054",
+      "description": "Slim Dial Dress Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 3341,
+      "compareAtPrice": 4176,
+      "stock": 22,
+      "sku": "SLK-WATCH-054",
+      "tags": [
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "watches",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Chronograph Style Watch",
+      "slug": "chronograph-style-watch-055",
+      "description": "Chronograph Style Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 3514,
+      "compareAtPrice": 4392,
+      "stock": 29,
+      "sku": "SLK-WATCH-055",
+      "tags": [
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "party-occasion",
+        "watches"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Minimal Square Dial Watch",
+      "slug": "minimal-square-dial-watch-056",
+      "description": "Minimal Square Dial Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 3687,
+      "compareAtPrice": 4608,
+      "stock": 36,
+      "sku": "SLK-WATCH-056",
+      "tags": [
+        "casual",
+        "mens-collection",
+        "new-arrivals",
+        "summer",
+        "watches"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Classic Leather Strap Watch",
+      "slug": "classic-leather-strap-watch-057",
+      "description": "Classic Leather Strap Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 3860,
+      "compareAtPrice": 4825,
+      "stock": 43,
+      "sku": "SLK-WATCH-057",
+      "tags": [
+        "festival",
+        "mens-collection",
+        "new-arrivals",
+        "watches",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Sport Digital Watch",
+      "slug": "sport-digital-watch-058",
+      "description": "Sport Digital Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 4033,
+      "compareAtPrice": 5041,
+      "stock": 50,
+      "sku": "SLK-WATCH-058",
+      "tags": [
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "office-workwear",
+        "watches"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Two Tone Everyday Watch",
+      "slug": "two-tone-everyday-watch-059",
+      "description": "Two Tone Everyday Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 4206,
+      "compareAtPrice": 5257,
+      "stock": 57,
+      "sku": "SLK-WATCH-059",
+      "tags": [
+        "mens-collection",
+        "new-arrivals",
+        "party-occasion",
+        "summer",
+        "watches"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Simple Everyday Watch",
+      "slug": "simple-everyday-watch-060",
+      "description": "Simple Everyday Watch from Meridian. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Meridian",
+      "categorySlug": "watches",
+      "price": 4379,
+      "compareAtPrice": 5473,
+      "stock": 64,
+      "sku": "SLK-WATCH-060",
+      "tags": [
+        "casual",
+        "mens-collection",
+        "new-arrivals",
+        "watches",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Classic Reversible Belt",
+      "slug": "classic-reversible-belt-061",
+      "description": "Classic Reversible Belt from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 4552,
+      "compareAtPrice": 5690,
+      "stock": 10,
+      "sku": "SLK-ACC-061",
+      "tags": [
+        "accessories",
+        "festival",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Everyday Cotton Cap",
+      "slug": "everyday-cotton-cap-062",
+      "description": "Everyday Cotton Cap from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 4725,
+      "compareAtPrice": 5906,
+      "stock": 17,
+      "sku": "SLK-ACC-062",
+      "tags": [
+        "accessories",
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Polarized Style Sunglasses",
+      "slug": "polarized-style-sunglasses-063",
+      "description": "Polarized Style Sunglasses from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 4898,
+      "compareAtPrice": 6122,
+      "stock": 24,
+      "sku": "SLK-ACC-063",
+      "tags": [
+        "accessories",
+        "mens-collection",
+        "new-arrivals",
+        "party-occasion",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Soft Knit Beanie",
+      "slug": "soft-knit-beanie-064",
+      "description": "Soft Knit Beanie from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 5071,
+      "compareAtPrice": 6338,
+      "stock": 31,
+      "sku": "SLK-ACC-064",
+      "tags": [
+        "accessories",
+        "casual",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Printed Lightweight Scarf",
+      "slug": "printed-lightweight-scarf-065",
+      "description": "Printed Lightweight Scarf from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 5244,
+      "compareAtPrice": 6555,
+      "stock": 38,
+      "sku": "SLK-ACC-065",
+      "tags": [
+        "accessories",
+        "festival",
+        "mens-collection",
+        "new-arrivals",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Minimal Card Holder",
+      "slug": "minimal-card-holder-066",
+      "description": "Minimal Card Holder from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 5417,
+      "compareAtPrice": 6771,
+      "stock": 45,
+      "sku": "SLK-ACC-066",
+      "tags": [
+        "accessories",
+        "mens-collection",
+        "new-arrivals",
+        "office-workwear",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Hair Claw Set",
+      "slug": "everyday-hair-claw-set-067",
+      "description": "Everyday Hair Claw Set from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 5590,
+      "compareAtPrice": 6987,
+      "stock": 52,
+      "sku": "SLK-ACC-067",
+      "tags": [
+        "accessories",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "party-occasion"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Classic Tie Set",
+      "slug": "classic-tie-set-068",
+      "description": "Classic Tie Set from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 5763,
+      "compareAtPrice": 7203,
+      "stock": 59,
+      "sku": "SLK-ACC-068",
+      "tags": [
+        "accessories",
+        "casual",
+        "mens-collection",
+        "new-arrivals",
+        "summer"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Compact Travel Pouch",
+      "slug": "compact-travel-pouch-069",
+      "description": "Compact Travel Pouch from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 5936,
+      "compareAtPrice": 7420,
+      "stock": 66,
+      "sku": "SLK-ACC-069",
+      "tags": [
+        "accessories",
+        "festival",
+        "mens-collection",
+        "new-arrivals",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Textured Winter Gloves",
+      "slug": "textured-winter-gloves-070",
+      "description": "Textured Winter Gloves from Slicko Edit. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Slicko Edit",
+      "categorySlug": "accessories",
+      "price": 6109,
+      "compareAtPrice": 7636,
+      "stock": 12,
+      "sku": "SLK-ACC-070",
+      "tags": [
+        "accessories",
+        "mens-collection",
+        "monsoon",
+        "new-arrivals",
+        "office-workwear"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Daily Hydration Face Moisturizer",
+      "slug": "daily-hydration-face-moisturizer-071",
+      "description": "Daily Hydration Face Moisturizer from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 6282,
+      "compareAtPrice": 7852,
+      "stock": 19,
+      "sku": "SLK-BEAUTY-071",
+      "tags": [
+        "beauty-and-personal-care",
+        "new-arrivals",
+        "party-occasion",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Gentle Daily Cleanser",
+      "slug": "gentle-daily-cleanser-072",
+      "description": "Gentle Daily Cleanser from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 6455,
+      "compareAtPrice": 8068,
+      "stock": 26,
+      "sku": "SLK-BEAUTY-072",
+      "tags": [
+        "beauty-and-personal-care",
+        "casual",
+        "new-arrivals",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Lightweight Sunscreen SPF",
+      "slug": "lightweight-sunscreen-spf-073",
+      "description": "Lightweight Sunscreen SPF from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 6628,
+      "compareAtPrice": 8285,
+      "stock": 33,
+      "sku": "SLK-BEAUTY-073",
+      "tags": [
+        "beauty-and-personal-care",
+        "festival",
+        "monsoon",
+        "new-arrivals",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Nourishing Lip Balm Set",
+      "slug": "nourishing-lip-balm-set-074",
+      "description": "Nourishing Lip Balm Set from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 6801,
+      "compareAtPrice": 8501,
+      "stock": 40,
+      "sku": "SLK-BEAUTY-074",
+      "tags": [
+        "beauty-and-personal-care",
+        "new-arrivals",
+        "office-workwear",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Body Lotion",
+      "slug": "everyday-body-lotion-075",
+      "description": "Everyday Body Lotion from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 6974,
+      "compareAtPrice": 8717,
+      "stock": 47,
+      "sku": "SLK-BEAUTY-075",
+      "tags": [
+        "beauty-and-personal-care",
+        "new-arrivals",
+        "party-occasion",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Gentle Shampoo",
+      "slug": "gentle-shampoo-076",
+      "description": "Gentle Shampoo from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 647,
+      "compareAtPrice": 808,
+      "stock": 54,
+      "sku": "SLK-BEAUTY-076",
+      "tags": [
+        "beauty-and-personal-care",
+        "casual",
+        "monsoon",
+        "new-arrivals",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Daily Conditioner",
+      "slug": "daily-conditioner-077",
+      "description": "Daily Conditioner from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 820,
+      "compareAtPrice": 1025,
+      "stock": 61,
+      "sku": "SLK-BEAUTY-077",
+      "tags": [
+        "beauty-and-personal-care",
+        "festival",
+        "new-arrivals",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Hydrating Face Serum",
+      "slug": "hydrating-face-serum-078",
+      "description": "Hydrating Face Serum from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 993,
+      "compareAtPrice": 1241,
+      "stock": 68,
+      "sku": "SLK-BEAUTY-078",
+      "tags": [
+        "beauty-and-personal-care",
+        "new-arrivals",
+        "office-workwear",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Soft Matte Lip Color",
+      "slug": "soft-matte-lip-color-079",
+      "description": "Soft Matte Lip Color from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 1166,
+      "compareAtPrice": 1457,
+      "stock": 14,
+      "sku": "SLK-BEAUTY-079",
+      "tags": [
+        "beauty-and-personal-care",
+        "monsoon",
+        "new-arrivals",
+        "party-occasion",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Travel Care Essentials Kit",
+      "slug": "travel-care-essentials-kit-080",
+      "description": "Travel Care Essentials Kit from Glow Theory. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Glow Theory",
+      "categorySlug": "beauty-personal-care",
+      "price": 1339,
+      "compareAtPrice": 1673,
+      "stock": 21,
+      "sku": "SLK-BEAUTY-080",
+      "tags": [
+        "beauty-and-personal-care",
+        "casual",
+        "new-arrivals",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Soft Cotton Cushion Cover Set",
+      "slug": "soft-cotton-cushion-cover-set-081",
+      "description": "Soft Cotton Cushion Cover Set from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 1512,
+      "compareAtPrice": 1890,
+      "stock": 28,
+      "sku": "SLK-HOME-081",
+      "tags": [
+        "festival",
+        "home-and-living",
+        "new-arrivals",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "Lightweight Throw Blanket",
+      "slug": "lightweight-throw-blanket-082",
+      "description": "Lightweight Throw Blanket from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 1685,
+      "compareAtPrice": 2106,
+      "stock": 35,
+      "sku": "SLK-HOME-082",
+      "tags": [
+        "home-and-living",
+        "monsoon",
+        "new-arrivals",
+        "office-workwear",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Minimal Ceramic Mug Set",
+      "slug": "minimal-ceramic-mug-set-083",
+      "description": "Minimal Ceramic Mug Set from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 1858,
+      "compareAtPrice": 2322,
+      "stock": 42,
+      "sku": "SLK-HOME-083",
+      "tags": [
+        "home-and-living",
+        "new-arrivals",
+        "party-occasion",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Textured Table Runner",
+      "slug": "textured-table-runner-084",
+      "description": "Textured Table Runner from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 2031,
+      "compareAtPrice": 2538,
+      "stock": 49,
+      "sku": "SLK-HOME-084",
+      "tags": [
+        "casual",
+        "home-and-living",
+        "new-arrivals",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Reusable Storage Basket",
+      "slug": "reusable-storage-basket-085",
+      "description": "Reusable Storage Basket from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 2204,
+      "compareAtPrice": 2755,
+      "stock": 56,
+      "sku": "SLK-HOME-085",
+      "tags": [
+        "festival",
+        "home-and-living",
+        "monsoon",
+        "new-arrivals",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Cotton Bath Towel Set",
+      "slug": "cotton-bath-towel-set-086",
+      "description": "Cotton Bath Towel Set from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 2377,
+      "compareAtPrice": 2971,
+      "stock": 63,
+      "sku": "SLK-HOME-086",
+      "tags": [
+        "home-and-living",
+        "new-arrivals",
+        "office-workwear",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Compact Desk Organizer",
+      "slug": "compact-desk-organizer-087",
+      "description": "Compact Desk Organizer from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 2550,
+      "compareAtPrice": 3187,
+      "stock": 70,
+      "sku": "SLK-HOME-087",
+      "tags": [
+        "home-and-living",
+        "new-arrivals",
+        "party-occasion",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Soft Bedside Rug",
+      "slug": "soft-bedside-rug-088",
+      "description": "Soft Bedside Rug from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 2723,
+      "compareAtPrice": 3403,
+      "stock": 16,
+      "sku": "SLK-HOME-088",
+      "tags": [
+        "casual",
+        "home-and-living",
+        "monsoon",
+        "new-arrivals",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Insulated Travel Bottle",
+      "slug": "insulated-travel-bottle-089",
+      "description": "Insulated Travel Bottle from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 2896,
+      "compareAtPrice": 3620,
+      "stock": 23,
+      "sku": "SLK-HOME-089",
+      "tags": [
+        "festival",
+        "home-and-living",
+        "new-arrivals",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Decorative Cushion Set",
+      "slug": "decorative-cushion-set-090",
+      "description": "Decorative Cushion Set from Everyday Living. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Everyday Living",
+      "categorySlug": "home-living",
+      "price": 3069,
+      "compareAtPrice": 3836,
+      "stock": 30,
+      "sku": "SLK-HOME-090",
+      "tags": [
+        "home-and-living",
+        "new-arrivals",
+        "office-workwear",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Quick Dry Training T-Shirt",
+      "slug": "quick-dry-training-t-shirt-091",
+      "description": "Quick Dry Training T-Shirt from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 3242,
+      "compareAtPrice": 4052,
+      "stock": 37,
+      "sku": "SLK-SPORT-091",
+      "tags": [
+        "monsoon",
+        "new-arrivals",
+        "party-occasion",
+        "sportswear",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": true
+    },
+    {
+      "name": "High Waist Training Leggings",
+      "slug": "high-waist-training-leggings-092",
+      "description": "High Waist Training Leggings from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 3415,
+      "compareAtPrice": 4268,
+      "stock": 44,
+      "sku": "SLK-SPORT-092",
+      "tags": [
+        "casual",
+        "new-arrivals",
+        "sportswear",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Light Support Sports Bra",
+      "slug": "light-support-sports-bra-093",
+      "description": "Light Support Sports Bra from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 3588,
+      "compareAtPrice": 4485,
+      "stock": 51,
+      "sku": "SLK-SPORT-093",
+      "tags": [
+        "festival",
+        "new-arrivals",
+        "sportswear",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Lightweight Track Pants",
+      "slug": "lightweight-track-pants-094",
+      "description": "Lightweight Track Pants from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 3761,
+      "compareAtPrice": 4701,
+      "stock": 58,
+      "sku": "SLK-SPORT-094",
+      "tags": [
+        "monsoon",
+        "new-arrivals",
+        "office-workwear",
+        "sportswear",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Breathable Running Shorts",
+      "slug": "breathable-running-shorts-095",
+      "description": "Breathable Running Shorts from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 3934,
+      "compareAtPrice": 4917,
+      "stock": 65,
+      "sku": "SLK-SPORT-095",
+      "tags": [
+        "new-arrivals",
+        "party-occasion",
+        "sportswear",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Zip Front Training Jacket",
+      "slug": "zip-front-training-jacket-096",
+      "description": "Zip Front Training Jacket from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 4107,
+      "compareAtPrice": 5133,
+      "stock": 11,
+      "sku": "SLK-SPORT-096",
+      "tags": [
+        "casual",
+        "new-arrivals",
+        "sportswear",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Everyday Yoga Mat",
+      "slug": "everyday-yoga-mat-097",
+      "description": "Everyday Yoga Mat from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 4280,
+      "compareAtPrice": 5350,
+      "stock": 18,
+      "sku": "SLK-SPORT-097",
+      "tags": [
+        "festival",
+        "monsoon",
+        "new-arrivals",
+        "sportswear",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Training Tank Top",
+      "slug": "training-tank-top-098",
+      "description": "Training Tank Top from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 4453,
+      "compareAtPrice": 5566,
+      "stock": 25,
+      "sku": "SLK-SPORT-098",
+      "tags": [
+        "new-arrivals",
+        "office-workwear",
+        "sportswear",
+        "summer",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Performance Polo Tee",
+      "slug": "performance-polo-tee-099",
+      "description": "Performance Polo Tee from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 4626,
+      "compareAtPrice": 5782,
+      "stock": 32,
+      "sku": "SLK-SPORT-099",
+      "tags": [
+        "new-arrivals",
+        "party-occasion",
+        "sportswear",
+        "unisex",
+        "winter"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    },
+    {
+      "name": "Activewear Co-ord Set",
+      "slug": "activewear-co-ord-set-100",
+      "description": "Activewear Co-ord Set from Motion Lab. Designed for comfortable everyday styling and versatile use. Please verify material, fit and care details before publishing.",
+      "brand": "Motion Lab",
+      "categorySlug": "sportswear",
+      "price": 4799,
+      "compareAtPrice": 5998,
+      "stock": 39,
+      "sku": "SLK-SPORT-100",
+      "tags": [
+        "casual",
+        "monsoon",
+        "new-arrivals",
+        "sportswear",
+        "unisex"
+      ],
+      "isActive": true,
+      "isFeatured": false
+    }
+  ]
+}

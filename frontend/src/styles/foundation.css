@@ -1,0 +1,473 @@
+:root{font-family:"DM Sans",sans-serif;color:#201a23;background:#fbf8f5;font-synthesis:none;text-rendering:optimizeLegibility;--ink:#201a23;--muted:#817984;--plum:#24152b;--deep:#120d19;--pink:#e72b83;--orange:#f28a32;--line:#e9e1e5;--paper:#fbf8f5;--gold:#c7a36a}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;background:var(--paper)}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.brand{display:flex;align-items:center;gap:9px;min-width:145px;color:var(--ink)}
+.brand small{font-size:6px;letter-spacing:1.5px;display:block;margin-top:4px;color:#857a85}
+.icon-btn{border:0;background:none;color:#27202b;padding:4px;position:relative;display:inline-flex}
+.icon-btn svg{width:18px;height:18px;stroke-width:1.5}
+.count-wrap i{position:absolute;right:-7px;top:-7px;min-width:14px;height:14px;border-radius:50%;background:var(--pink);color:white;font-size:8px;font-style:normal;display:grid;place-items:center}
+.eyebrow{font-size:9px;font-weight:700;letter-spacing:2px;color:#a47791;text-transform:uppercase}
+.light-eyebrow{color:#f5a4ca}
+.btn{height:46px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;gap:13px;font-size:9px;letter-spacing:1px;font-weight:700;border:1px solid transparent;transition:.2s}
+.btn-primary{background:linear-gradient(105deg,#e52b83,#f18a34);color:white}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-light{background:#fff;color:#211726}
+.btn-outline{border-color:#cfc4ce;background:transparent;color:var(--ink)}
+.btn-outline:hover{border-color:var(--pink);color:var(--pink)}
+.text-link{font-size:9px;letter-spacing:1px;font-weight:700;display:inline-flex;align-items:center;gap:9px}
+.light-link{color:#f6d9e8;font-weight:500;text-transform:none;letter-spacing:0}
+.section{padding:80px 8.5%}
+.tile-2{background:linear-gradient(135deg,#7d394f,#d27a83)}
+.tile-3{background:linear-gradient(135deg,#343044,#84768f)}
+.tile-4{background:linear-gradient(135deg,#493528,#bd936b)}
+.tile-5{background:linear-gradient(135deg,#283b39,#718f7a)}
+.tile-6{background:linear-gradient(135deg,#392333,#9a557c)}
+.footer{background:var(--deep);color:#eee5ed;padding:55px 8.5% 20px}
+.brand-light{color:#fff}
+.brand-light small{color:#b3a4b5}
+.footer h4{font-size:9px;letter-spacing:1.5px;margin:6px 0 20px}
+.newsletter{display:flex;border-bottom:1px solid #6a5c6d;padding:8px 0}
+.newsletter input{color:#fff}
+.newsletter button{border:0;background:none;color:#fff;font-size:8px;letter-spacing:1px}
+.page-shell{max-width:1320px;margin:0 auto;padding:42px 7% 90px;min-height:420px}
+.breadcrumb{display:flex;align-items:center;gap:8px;font-size:9px;color:#928793;margin-bottom:30px}
+.breadcrumb a:hover{color:var(--pink)}
+.filters{border-right:1px solid var(--line);padding-right:20px}
+.price-title{margin-top:20px}
+.filters input[type=range]{width:100%;accent-color:#b24e83}
+.filters small{font-size:9px;color:#827783}
+.state-panel{padding:45px 20px;text-align:center;background:#f4eff2;color:#786d79;font-size:12px;line-height:1.8}
+.page-title-row{margin:18px 0 35px}
+.empty-state{text-align:center;padding:75px 15px;background:#f4eff2}
+.empty-icon{width:60px;height:60px;border-radius:50%;background:#281a2d;color:#fff;display:grid;place-items:center;font:30px "Playfair Display";margin:0 auto 20px}
+.empty-state h2{font:500 30px "Playfair Display";margin:10px}
+.empty-state p{font-size:11px;color:#817783;margin-bottom:24px}
+.checkout-main{display:grid;gap:18px}
+.checkout-card{background:white;border:1px solid var(--line);padding:25px}
+.checkout-step{display:flex;gap:13px;align-items:center;margin-bottom:23px}
+.checkout-step>span{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#f7e9f0;color:#b34e80;font-size:10px}
+.checkout-step h3{font:500 19px "Playfair Display";margin:0}
+.checkout-step p{font-size:9px;color:#918692;margin:4px 0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.wide-field{grid-column:span 2}
+.demo-warning{font-size:8px;color:#9a8997;line-height:1.6;display:block;margin-top:14px}
+.checkout-product{display:flex;align-items:center;gap:10px;margin:12px 0}
+.checkout-product img{width:42px;height:48px;object-fit:cover;background:#f2edf0}
+.checkout-product div{flex:1;min-width:0}
+.checkout-product b{font-size:9px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.checkout-product small{font-size:8px;color:#8c818c}
+.checkout-product strong{font-size:9px}
+.success-page{min-height:570px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 20px}
+.success-mark{width:75px;height:75px;border-radius:50%;background:#e9f3ed;color:#39865c;display:grid;place-items:center;margin-bottom:25px}
+.success-page h1{font:500 48px "Playfair Display";margin:13px}
+.success-page h1 em{color:#ac6086}
+.success-page>p{font-size:11px;color:#827783}
+.success-order{display:grid;grid-template-columns:1fr 1fr;gap:12px 35px;background:#f3edf1;padding:20px 35px;margin:25px 0;text-align:left}
+.success-order span{font-size:8px;letter-spacing:1px;color:#887b88}
+.success-order b{font-size:12px}
+.success-actions{display:flex;gap:10px}
+.remove-wish{border:0;background:none;color:#a65d83;font-size:8px;letter-spacing:1px;padding:12px}
+.password-field{display:flex;border:1px solid var(--line)}
+.password-field input{border:0;flex:1;min-width:0}
+.password-field button{border:0;background:white;padding:0 12px}
+.avatar{width:38px;height:38px;border-radius:50%;background:#f3e5ed;display:grid;place-items:center;color:#a44b7d;font:20px "Playfair Display"}
+.muted{font-size:10px;color:#928793}
+.progress-line{position:absolute;top:14px;left:8%;right:8%;height:2px;background:#e8dfe6}
+.progress-line i{display:block;width:8%;height:100%;background:#a65d83}
+.faq-list{max-width:850px;margin:35px auto}
+.faq-list details{border-bottom:1px solid var(--line);padding:18px 3px}
+.faq-list summary{font-size:12px;font-weight:600;display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none}
+.faq-list p{font-size:10px;color:#817783;line-height:1.8;max-width:700px}
+.dark-mode{--paper:#17121a;--ink:#f1eaf1;--line:#3b303d;background:#17121a;color:#f1eaf1}
+@media (max-width:1100px){.page-shell{padding-left:4%;padding-right:4%}}
+@media (max-width:760px){.brand{min-width:unset;margin-right:auto}.section{padding:55px 5%}.footer{padding:40px 6% 18px}.page-shell{padding:28px 5% 60px}.filters{border-right:0;border-bottom:1px solid var(--line);padding:0 0 15px;display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.success-page h1{font-size:38px}.success-actions{flex-direction:column;width:100%;max-width:280px}.form-grid{grid-template-columns:1fr}.wide-field{grid-column:auto}}
+/* SLICKO brand refresh: official logo, bold category tiles and editorial slider. */
+.brand-image{width:154px;min-width:154px;display:flex;align-items:center;justify-content:flex-start;gap:0}
+.brand-image img{width:auto;height:38px;object-fit:contain;object-position:left center;background:transparent}
+.brand-image.brand-light img{background:transparent;border-radius:0}
+.theme-toggle{align-items:center;justify-content:center}
+.theme-toggle svg{width:18px;height:18px}
+@keyframes heroFade{from{opacity:.55;transform:scale(1.015)}to{opacity:1;transform:scale(1)}}
+@keyframes copyRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.all-category-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tile-1{background:linear-gradient(135deg,#151a36,#344e88)}
+.tile-2{background:linear-gradient(135deg,#702043,#d14c79)}
+.tile-3{background:linear-gradient(135deg,#4b2b37,#b47c6e)}
+.tile-4{background:linear-gradient(135deg,#182c39,#587b8b)}
+.tile-5{background:linear-gradient(135deg,#4a281e,#bd7543)}
+.tile-6{background:linear-gradient(135deg,#31203f,#8552a4)}
+.dark-mode .brand-image{background:transparent;padding:0}
+@media (max-width:1100px){.all-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.brand-image{width:125px;min-width:125px}.brand-image img{height:43px}.all-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.theme-toggle{display:none}}
+@media (max-width:390px){.brand-image{width:108px;min-width:108px}.brand-image img{height:38px}}
+@media (max-width:760px){.theme-toggle{display:inline-flex}.theme-toggle svg{width:16px;height:16px}}
+/* SLICKO SIGNATURE MOTION SYSTEM — cinematic, refined and performance-friendly. */
+:root{--slicko-violet:#5b2a86;--slicko-coral:#ff5b63;--slicko-cyan:#27b6c8;--slicko-amber:#ff9b32}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+/* The desktop hero intentionally occupies 60% of the visible screen height. */
+@keyframes heroTimer{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes cinematicImage{0%{opacity:.35;transform:scale(1.09) translateX(1.5%);filter:saturate(.75)}100%{opacity:1;transform:scale(1) translateX(0);filter:saturate(1.08)}}
+@keyframes luxuryTextIn{0%{opacity:0;transform:translate3d(0,28px,0);filter:blur(7px)}100%{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
+@keyframes ambientDrift{0%{transform:translate3d(-2%,1%,0) rotate(-3deg);opacity:.65}100%{transform:translate3d(2%,-1%,0) rotate(3deg);opacity:1}}
+/* Scroll reveals are triggered once per section by IntersectionObserver. */
+.scroll-reveal{opacity:0;transform:translateY(34px);filter:blur(3px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.75,.25,1),filter .85s ease}
+.scroll-reveal.is-visible{opacity:1;transform:translateY(0);filter:blur(0)}
+/* Bold luxury colour, soft light sweeps and tactile hover details. */
+.btn:active,.icon-btn:active{transform:scale(.97)}
+/* Keep motion comfortable for visitors who request reduced motion. */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.scroll-reveal{opacity:1;transform:none;filter:none}}
+@media (max-width:760px){.scroll-reveal{transform:translateY(20px)}}
+/* =========================================================
+   SLICKO ATELIER — BOLD EDITORIAL LUXURY REDESIGN
+   Visual refresh only: existing routes, store logic and API stay intact.
+   ========================================================= */
+:root{
+  --ink:#171020;--muted:#746b78;--plum:#260b2c;--deep:#100817;
+  --pink:#f01883;--orange:#ff762e;--line:#eadfe8;--paper:#fffaf7;
+  --gold:#d7ad68;--electric:#6336db;--wine:#651b43;
+}
+body{background:#fffaf7;color:var(--ink)}
+.brand-image img{height:54px;max-width:190px;object-fit:contain}
+.icon-btn{transition:transform .25s,color .25s}
+.icon-btn:hover{color:var(--pink);transform:translateY(-3px)}
+/* Hero: 70% viewport height, editorial image composition and strong hierarchy. */
+@keyframes editorialPhotoReveal{0%{opacity:.3;transform:scale(1.12);filter:blur(4px) saturate(.75)}100%{opacity:1;transform:scale(1);filter:blur(0) saturate(1.13)}}
+@keyframes editorialCopyIn{0%{opacity:0;transform:translate3d(0,45px,0);filter:blur(9px)}65%{filter:blur(0)}100%{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
+@keyframes heroGlowDrift{0%{transform:translate3d(-1.5%,1%,0) scale(1);opacity:.65}100%{transform:translate3d(1.5%,-1%,0) scale(1.06);opacity:1}}
+/* Trust strip becomes a clean premium service bar. */
+/* Oversized editorial headings and richer category tiles. */
+.section{padding:96px 8.5%}
+.all-category-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.all-category-grid .tile-1{background-image:url("https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-2{background-image:url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-3{background-image:url("https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=850&q=85"),linear-gradient(135deg,#53324e,#211327)}
+.all-category-grid .tile-4{background-image:url("https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-5{background-image:url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-6{background-image:url("https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-7{background-image:url("https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-8{background-image:url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-9{background-image:url("https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-10{background-image:url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-11{background-image:url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-12{background-image:url("https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-13{background-image:url("https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-14{background-image:url("https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-15{background-image:url("https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-16{background-image:url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-17{background-image:url("https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-18{background-image:url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=850&q=85")}
+.all-category-grid .tile-19{background-image:url("https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=850&q=85")}
+/* Product cards: gallery-like presentation with stronger hover response. */
+/* Campaign banner becomes a dramatic full-bleed fashion interlude. */
+.footer{background:#100817;border-top:3px solid transparent;border-image:linear-gradient(90deg,#f01883,#7438d5,#ff792f) 1}
+/* Dark theme retains the same bold identity. */
+.dark-mode .section{background:#17101c}
+/* Responsive composition: preserve 70vh hero without clipping the message. */
+@media (max-width:1100px){.all-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.brand-image{min-width:112px;width:112px}.brand-image img{height:42px;max-width:112px}.section{padding:65px 5%}.all-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+/* SLICKO hero refinement: one clean message per slide, no text collision. */
+@keyframes slickoHeroPhoto{
+  from{opacity:.55;transform:scale(1.045)}
+  to{opacity:1;transform:scale(1)}
+}
+@keyframes slickoHeroCopy{
+  from{opacity:0;transform:translate3d(0,18px,0);filter:blur(5px)}
+  to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+}
+/* ==========================================================
+   SLICKO CHAMPAGNE GOLD LUXURY THEME
+   A warm metallic-gold and espresso palette layered over the
+   existing layout. All shopping and page functionality stays intact.
+   ========================================================== */
+:root{
+  --ink:#24190f;
+  --muted:#796b59;
+  --plum:#38251b;
+  --deep:#17100b;
+  --pink:#9d6330;
+  --orange:#c58b3d;
+  --line:#e4d2b2;
+  --paper:#f8f1e5;
+  --gold:#c49a52;
+  --gold-light:#e6c987;
+  --gold-dark:#8d642d;
+  --espresso:#2b1d13;
+  --cream:#fffaf0;
+}
+body{background:var(--paper);color:var(--ink)}
+.brand{color:#24190f}
+.brand small{color:#80643b}
+.icon-btn{color:#392717}
+.count-wrap i{background:linear-gradient(135deg,#e4c47c,#a87532);color:#24190f}
+.section{background:linear-gradient(180deg,#fbf6eb 0%,#f4ead8 100%)}
+.footer{background:#1b120c;border-image:linear-gradient(90deg,#8f632d,#e6c987,#a87532) 1}
+.footer .brand-light b{color:#fff7e8}
+.footer .brand-light small{color:#d7bd8a}
+/* Gold-toned surfaces for forms, account pages and shopping panels. */
+input,textarea,select{accent-color:#a87938}
+input:focus,textarea:focus,select:focus{outline-color:#bd914b}
+/* Keep the user's dark-mode switch functional, with a midnight-bronze variant. */
+.dark-mode{--ink:#f7edda;--muted:#c2ae8b;--line:#57442b;--paper:#17110c}
+.dark-mode .brand small{color:#c5a873}
+/* ===== Compact navbar ===== */
+:root{--nav-total:120px}
+.brand-image{width:128px;min-width:128px}
+.brand-image img{height:40px;max-width:128px}
+/* ===== Hero fits the window; v3 photo slide, champagne text ===== */
+@keyframes heroWipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+/* ===== Smaller collection photos ===== */
+.all-category-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;max-width:1180px;margin-inline:auto}
+/* ===== Login / sign up (from v3, in champagne colours) ===== */
+@media (max-width:1100px){.all-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){:root{--nav-total:116px}.brand-image{width:108px;min-width:108px;margin-right:auto}.brand-image img{height:36px;max-width:108px}.all-category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+/* ===== Faster hero slide ===== */
+/* ===== Tighter home page spacing ===== */
+.section{padding-block:36px}
+/* ===== Larger text: login, account and other inner pages ===== */
+.breadcrumb,.faq-list p{font-size:14px}
+.faq-list summary{font-size:17px}
+/* Black text (light mode only) */
+body:not(.dark-mode) :is(.auth-card,.account-layout,.page-shell) :is(h1,h2,h3,p,label,small,b,strong,summary,input,textarea,.eyebrow,.breadcrumb,.breadcrumb a,.account-sidebar>a,.sidebar-logout,.account-stats span,.auth-switch,.summary-row span,.text-link,h1 em){color:var(--text)}
+body:not(.dark-mode) .auth-tabs button:not(.active),body:not(.dark-mode) .auth-switch button{color:var(--pink)}
+@media (max-width:760px){.section{padding-block:28px}}
+/* ===== Hero photo fills its panel, no blurred backdrop ===== */
+/* ===== Collections, Trending now and Just for you share one layout ===== */
+.category-feature{padding-bottom:20px}
+/* ===== Login and sign up fit the screen ===== */
+/* SLICKO category drill-down navigation */
+.subcategory-panel{margin:22px 0 25px;padding:18px 20px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 28px rgba(42,25,39,.045)}
+.subcategory-label{display:block;margin-bottom:12px;color:#9b6c86;font-size:8px;font-weight:700;letter-spacing:1.8px}
+.subcategory-chips{display:flex;flex-wrap:wrap;gap:9px}
+.subcategory-chips button{border:1px solid #e6dce4;background:#fff;color:#574b58;padding:10px 15px;font-size:9px;letter-spacing:.35px;transition:all .2s}
+.subcategory-chips button:hover,.subcategory-chips button.active{background:#28192c;color:#fff;border-color:#28192c;transform:translateY(-2px);box-shadow:0 7px 16px rgba(40,25,44,.13)}
+.dark-mode .subcategory-panel{background:#211a25;border-color:#3b303d}
+.dark-mode .subcategory-chips button{background:#2a202d;color:#eee;border-color:#4a3b4b}
+.dark-mode .subcategory-chips button.active,.dark-mode .subcategory-chips button:hover{background:#b45b87;border-color:#b45b87;color:#fff}
+@media (max-width:760px){.subcategory-panel{padding:14px}.subcategory-chips{gap:7px}.subcategory-chips button{padding:9px 11px;font-size:8px}}
+/* ===== Profile, addresses, orders, modal, mobile tab bar ===== */
+.avatar-img{object-fit:cover;border-radius:50%;display:block}
+.photo-btn{position:absolute;right:-2px;bottom:-2px;width:34px;height:34px;border-radius:50%;border:2px solid #fff;background:#2b1d13;color:#f7e9c9;display:grid;place-items:center;cursor:pointer}
+.text-link.danger{color:#a3262f;background:none;border:0;cursor:pointer}
+button.text-link{background:none;border:0;cursor:pointer;padding:0;font:inherit;font-weight:700;letter-spacing:1px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.small-btn{min-height:0!important;height:38px;padding:0 16px!important;font-size:12px!important}
+.wide-form{max-width:none}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+.form-grid .wide-field,.form-grid .field-group{grid-column:1/-1}
+.field-group>span{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
+.radio-row{display:flex;gap:10px;flex-wrap:wrap}
+.radio-pill{display:inline-flex!important;align-items:center;gap:6px;border:1px solid #dccaa0;padding:9px 16px;border-radius:99px;cursor:pointer;font-weight:600!important;margin:0!important;background:#fffdf8}
+.radio-pill input{width:auto!important;accent-color:#8b5d23}
+.radio-pill:has(input:checked){background:#2b1d13;color:#f7e9c9;border-color:#2b1d13}
+.check-row{display:flex!important;flex-direction:row!important;align-items:center;gap:8px;font-weight:600;margin:14px 0}
+.check-row input{width:auto!important;accent-color:#8b5d23}
+.form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.form-note{display:flex;align-items:center;gap:8px;color:#1f6b3a;font-weight:600;margin:12px 0;font-size:14px;flex-wrap:wrap}
+.tab-row{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;align-items:center}
+.tab-row button{white-space:nowrap;border:1px solid #dccaa0;background:#fffdf8;padding:9px 16px;border-radius:99px;font-weight:700;font-size:13px;cursor:pointer;color:inherit}
+.tab-row button.active{background:#2b1d13;color:#f7e9c9;border-color:#2b1d13}
+.tab-row .text-link{border:0;background:none;margin-left:auto}
+.orders-search{display:flex;align-items:center;gap:10px;border:1px solid #dccaa0;background:#fffdf8;padding:0 14px;margin:14px 0}
+.orders-search input{flex:1;border:0;background:none;padding:13px 0;font:inherit;font-size:16px;outline:0;color:inherit}
+.empty-state.compact{padding:38px 18px}
+.empty-icon svg{display:block;margin:auto}
+.switch{width:50px;height:28px;border-radius:99px;border:0;background:#cdbf9f;position:relative;cursor:pointer;flex:none;transition:background .2s}
+.switch i{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch.on{background:#2b1d13}
+.switch.on i{transform:translateX(22px)}
+.cat-head{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:inherit;font-size:17px}
+.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}
+.contact-cards div{background:#fff;border:1px solid #e8d8b4;padding:18px;display:flex;flex-direction:column;gap:6px}
+.contact-cards svg{color:#8b5d23}
+.track-products h4,.track-details h4,.track-status h4{margin:22px 0 10px;font-size:15px;letter-spacing:1px;text-transform:uppercase}
+.track-products>div{display:flex;gap:10px;overflow-x:auto}
+.track-products figure{margin:0;text-align:center;flex:none}
+.track-products img{width:70px;height:84px;object-fit:cover;display:block;border:1px solid #e8d8b4}
+.track-products figcaption{font-size:12px;margin-top:4px}
+.track-details>div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-bottom:1px solid #f0e4c6;font-size:15px}
+.track-details span{color:#6b5a48}
+.track-details b{text-align:right}
+.track-status ol{list-style:none;margin:0;padding:0}
+.track-status li{display:flex;gap:14px;position:relative;padding-bottom:22px}
+.track-status li:not(:last-child):before{content:"";position:absolute;left:10px;top:22px;bottom:0;width:2px;background:#e0d2b0}
+.track-status li.done:not(:last-child):before{background:#b9812e}
+.track-status li i{width:22px;height:22px;border-radius:50%;border:2px solid #cdbf9f;display:grid;place-items:center;flex:none;background:#fff;color:#fff}
+.track-status li.done i{background:#b9812e;border-color:#b9812e}
+.track-status li div{display:flex;flex-direction:column}
+.track-status small{color:#6b5a48}
+.track-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.modal-backdrop{position:fixed;inset:0;background:rgba(20,12,6,.55);display:grid;place-items:center;z-index:300;padding:20px}
+.modal-card{background:var(--card);color:var(--text);max-width:380px;width:100%;padding:28px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.modal-icon{width:52px;height:52px;border-radius:50%;background:#fbe3dc;color:#d8402f;display:grid;place-items:center;margin:0 auto 12px}
+.modal-card h3{margin:0 0 6px;font-size:22px}
+.modal-card p{margin:0 0 20px;color:#444}
+.modal-actions{display:flex;gap:12px}
+.modal-actions .btn{flex:1;justify-content:center}
+@media (max-width:900px){.contact-cards{grid-template-columns:1fr}}
+@media (max-width:760px){body{padding-bottom:64px}.bn-icon{position:relative;display:grid;place-items:center}.bn-icon i{position:absolute;top:-6px;right:-10px;background:#b9812e;color:#fff;font-style:normal;font-size:10px;min-width:16px;height:16px;border-radius:99px;display:grid;place-items:center;padding:0 4px}.form-grid{grid-template-columns:1fr}.sidebar-logout{grid-column:1/-1}}
+body.dark-mode .profile-card,body.dark-mode .account-panel,body.dark-mode .seller-card,body.dark-mode .cat-block,body.dark-mode .contact-cards div,body.dark-mode .track-page .tracking-card{background:#1c1510;border-color:#3b2c1c;color:#f3e7cf}
+body.dark-mode .address-card,body.dark-mode .address-pick,body.dark-mode .coupon-card,body.dark-mode .address-edit{background:#241a12;border-color:#4a3822;color:#f3e7cf}
+body.dark-mode .modal-card{background:#1c1510;color:#f3e7cf}
+body.dark-mode .modal-card p{color:#d9cba9}
+body:not(.dark-mode) .page-shell .coupon-left b,body:not(.dark-mode) .page-shell .coupon-left svg{color:#f7e9c9}
+body:not(.dark-mode) .page-shell .radio-pill:has(input:checked){color:#f7e9c9}
+body:not(.dark-mode) .page-shell .form-note{color:#1f6b3a}
+body:not(.dark-mode) .page-shell .auth-error{color:#a3262f}
+body:not(.dark-mode) .page-shell .text-link.danger{color:#a3262f}
+/* ==========================================================================
+   SLICKO BRAND THEME — official logo colours, gradients, light + dark mode.
+   Everything is driven by the tokens below; toggling body.dark-mode swaps them.
+   ========================================================================== */
+:root{
+  /* 1. Brand colours (from the logo) */
+  --navy:#080F2B; --brand-pink:#C90062; --brand-orange:#FF5A00; --brand-blue:#087BFA;
+  --brand-purple:#6425D9; --gradient-pink:#F50076; --brand-yellow:#FFB900;
+  --soft-pink:#FFE5F0; --lavender:#EEE7FF;
+  /* 2. Brand gradients */
+  --gradient-main:linear-gradient(105deg,#087BFA,#6425D9,#F50076,#FF5A00,#FFB900);
+  --gradient-orange:linear-gradient(135deg,#FF5A00,#FFB900);
+  /* 3. Light mode */
+  --bg:#FFFFFF; --bg2:#F7F7FA; --card:#FFFFFF; --text:#080F2B; --text2:#777777; --border:#E5E5EB;
+  --accent:#C90062;            /* readable accent for text/links on this mode */
+  --accent2:#6425D9;
+  --solid:#080F2B;             /* solid active/selected surfaces */
+  --solid-text:#FFFFFF;
+  --tint:#FFE5F0;              /* soft highlight surface */
+  --tint2:#EEE7FF;
+  --shadow:0 10px 30px rgba(8,15,43,.08);
+  /* legacy variable names used throughout the old rules */
+  --ink:var(--text); --muted:var(--text2); --line:var(--border); --paper:var(--bg);
+  --pink:var(--accent); --orange:#FF5A00; --gold:#FFB900; --plum:#080F2B; --deep:#080F2B;
+  color:var(--text); background:var(--bg);
+}
+body.dark-mode{
+  /* 4. Dark mode */
+  --bg:#090B18; --bg2:#11152A; --card:#171A30; --text:#FFFFFF; --text2:#B7B9C5; --border:#292D43;
+  --accent:#F50076; --accent2:#9a6bff;
+  --solid:#6425D9; --solid-text:#FFFFFF;
+  --tint:rgba(245,0,118,.14); --tint2:rgba(100,37,217,.22);
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+  --ink:var(--text); --muted:var(--text2); --line:var(--border); --paper:var(--bg);
+  --pink:var(--accent); --deep:#090B18;
+  background:var(--bg); color:var(--text);
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--text)}
+/* ---- top bars ---- */
+body.dark-mode .announcement{background:#05060f;border-bottom:1px solid var(--border)}
+body.dark-mode .site-header{background:var(--bg);border-color:var(--border);box-shadow:none}
+.brand,.brand small{color:var(--text)}
+.count-wrap i{background:var(--gradient-orange);color:#fff}
+body.dark-mode .main-nav{background:transparent}
+body.dark-mode .brand-image{background:transparent;padding:0}
+/* ---- hero ---- */
+body.dark-mode .hero.hero-slider{background:#05060f}
+/* ---- buttons ---- */
+.btn-light{background:#fff;color:var(--navy)}
+.btn-outline{border-color:var(--border);color:var(--text);background:transparent}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+/* ---- trust bar + sections ---- */
+body.dark-mode .trust-row svg{color:#a98bff}
+.category-feature{background:var(--bg2)}
+body:not(.dark-mode) :is(.auth-card,.account-layout,.page-shell) h1 em{-webkit-text-fill-color:transparent;color:transparent}
+.text-link{color:var(--accent)}
+.light-link{color:#fff}
+/* ---- category tiles ---- */
+/* ---- product cards ---- */
+body:not(.dark-mode) .product-brand{color:var(--brand-purple)}
+/* ---- editorial banner + newsletter ---- */
+body.dark-mode .newsletter-band{background:radial-gradient(ellipse at 85% 0%,rgba(8,123,250,.3),transparent 40%),linear-gradient(115deg,#090B18 0%,#2a1670 55%,#8f0047 100%)}
+/* ---- footer ---- */
+.footer{background:var(--navy);color:#fff;border-top:3px solid transparent;border-image:var(--gradient-main) 1}
+body.dark-mode .footer{background:#05060f}
+.footer h4{color:#fff}
+.newsletter{border-color:rgba(255,255,255,.35)}
+/* ---- inner pages: text ---- */
+body.dark-mode .page-shell :is(h1,h2,h3,h4,b,strong,summary,label,.summary-row b,.summary-total){color:var(--text)}
+body.dark-mode .page-shell :is(h1,h2) em{-webkit-text-fill-color:transparent;color:transparent}
+.avatar{background:var(--tint);color:var(--accent)}
+.success-mark{background:#e6f7ee;color:#18874f}
+/* ---- surfaces: cards / panels ---- */
+body.dark-mode :is(.profile-card,.account-panel,.seller-card,.cat-block,.contact-cards div,.track-page .tracking-card,.order-card,.order-row,.summary-card,.checkout-card,.account-sidebar,.auth-card,.account-form,.tracking-card,.subcategory-panel){
+  background:var(--card);border-color:var(--border);color:var(--text)}
+body.dark-mode :is(.address-card,.address-pick,.address-edit,.coupon-card){background:var(--bg2);border-color:var(--border);color:var(--text)}
+.empty-icon{background:var(--solid);color:var(--solid-text)}
+.checkout-step>span{background:var(--tint);color:var(--accent)}
+.progress-line{background:var(--border)}
+.track-status li i{background:var(--card);border-color:var(--border)}
+.track-status li.done i{background:var(--brand-purple);border-color:var(--brand-purple)}
+.track-status li:not(:last-child):before{background:var(--border)}
+.track-status li.done:not(:last-child):before{background:var(--brand-purple)}
+.track-details>div{border-color:var(--border)}
+.track-products img{border-color:var(--border)}
+/* ---- forms ---- */
+.password-field{border-color:var(--border);background:var(--bg2)}
+.password-field button{background:transparent;color:var(--text2)}
+.password-field input{background:transparent}
+body:not(.dark-mode) .auth-tabs button:not(.active){color:var(--text)}
+.form-note{color:#18874f}
+.radio-pill:has(input:checked),.tab-row button.active,.subcategory-chips button:hover,.subcategory-chips button.active{
+  background:var(--solid);border-color:var(--solid);color:var(--solid-text)}
+.subcategory-label{color:var(--accent2)}
+.switch{background:#cfd1dc}
+body.dark-mode .switch{background:#3a3f5c}
+.switch.on{background:var(--brand-purple)}
+.photo-btn{background:var(--solid);color:var(--solid-text);border-color:var(--card)}
+body:not(.dark-mode) .page-shell .coupon-left b,body:not(.dark-mode) .page-shell .coupon-left svg,
+body:not(.dark-mode) .page-shell .radio-pill:has(input:checked){color:#fff}
+.modal-icon{background:var(--tint);color:var(--accent)}
+.modal-card p{color:var(--text2)}
+body.dark-mode .modal-card p{color:var(--text2)}
+.modal-backdrop{background:rgba(8,15,43,.6)}
+.bn-icon i{background:var(--gradient-orange);color:#fff}
+/* ---- brand accent details ---- */
+::selection{background:var(--brand-purple);color:#fff}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brand-blue);outline-offset:2px}
+.logo-gradient-text{background:var(--gradient-main);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* ---------- Forgot password / auth feedback ---------- */
+.demo-code{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;margin:6px 0;border:1px dashed var(--accent,#8b5d23);background:rgba(199,163,106,.14);font-size:13px;line-height:1.5}
+.demo-code svg{flex:none;margin-top:2px}
+.demo-code b{letter-spacing:3px;font-size:16px}
+/* ===== Account / profile screen: fitted to the site layout ===== */
+/* Profile card: photo + details on the left, stats on the right, all on one row */
+/* Payment history */
+.pay-stats{grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0}
+.pay-list{display:grid;gap:10px;margin-top:14px}
+.pay-row{display:flex;align-items:center;gap:14px;padding:14px 16px;background:#fff;border:1px solid #e8d8b4;transition:.15s}
+.pay-row:hover{border-color:var(--accent,#8b5d23);transform:translateY(-1px)}
+.pay-icon{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f1e5ca;color:#8b5d23}
+.pay-main{flex:1;min-width:0;display:grid;gap:2px}
+.pay-main b{font-size:15px}
+.pay-main small{font-size:12.5px;color:#7a6a58;overflow-wrap:anywhere}
+.pay-side{display:grid;justify-items:end;gap:6px;text-align:right}
+.pay-side strong{font-size:16px}
+.pay-badge{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.4px;padding:4px 9px;border-radius:99px;white-space:nowrap}
+.pay-badge.paid{background:#e3f3e9;color:#1f6b3a}
+.pay-badge.pending{background:#fdf0d3;color:#8a5a00}
+.pay-badge.refund{background:#e6eefb;color:#254a8a}
+.pay-badge.neutral{background:#eee8e0;color:#5c4f43}
+body.dark-mode .pay-row{background:#1c1510;border-color:#3b2c1c;color:#f3e7cf}
+body.dark-mode .pay-main small{color:#bfae95}
+body.dark-mode .pay-icon{background:#2b1d13;color:#e8c77e}
+body.dark-mode .pay-badge.paid{background:#173324;color:#8fdcaa}
+body.dark-mode .pay-badge.pending{background:#3a2c0e;color:#f0c76a}
+body.dark-mode .pay-badge.refund{background:#17263f;color:#9dbcf0}
+body.dark-mode .pay-badge.neutral{background:#2b241d;color:#d0c3b2}
+@media (max-width:760px){.pay-row{flex-wrap:wrap}.pay-side{width:100%;grid-auto-flow:column;justify-content:space-between;align-items:center;justify-items:start}}
+/* Separate international and Indian/local brand directories on the landing page. */
+.brand-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:26px 0 20px}
+.brand-tabs button{border:1px solid rgba(141,100,45,.35);background:transparent;color:var(--ink,#2b1d13);padding:11px 17px;border-radius:2px;font:inherit;font-size:11px;letter-spacing:.06em;cursor:pointer;transition:all .25s ease}
+.brand-tabs button:hover,.brand-tabs button.active{background:#2b1d13;color:#f8f1e5;border-color:#2b1d13;transform:translateY(-2px)}
+.brand-products-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:8px 0 18px;padding:14px 0;border-bottom:1px solid rgba(141,100,45,.2);font-size:12px}
+.brand-products-heading>div b{font-family:Georgia,serif;font-size:20px;font-weight:500}
+.brand-products-heading>div span,.brand-products-heading>span{color:#8d642d;font-size:9px;letter-spacing:.12em}
+@media (max-width:650px){.brand-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px}.brand-tabs button{white-space:nowrap;padding:10px 13px}.brand-products-heading{align-items:flex-start;flex-direction:column}.brand-products-heading>div b{font-size:17px}}
+.brand-shortcut-links{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.brand-shortcut-links a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px 15px;background:rgba(255,255,255,.48);border:1px solid rgba(141,100,45,.24);color:#2b1d13;text-decoration:none;font-size:10px;letter-spacing:.1em;transition:all .25s}
+.brand-shortcut-links a:hover{background:#2b1d13;color:#f8f1e5;transform:translateY(-2px)}
+@media (max-width:700px){.brand-shortcut-links{grid-template-columns:1fr 1fr}.brand-shortcut-links a{padding:13px 10px;font-size:8px}}
+/* Category photography is rendered as lazy-loaded img elements to avoid eager background downloads. */

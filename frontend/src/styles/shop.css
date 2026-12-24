@@ -1,0 +1,36 @@
+/* Legacy shared shop helper rules cleaned of pink/purple/navy tokens.
+   Active page styling is in Shop.css, Categories.css, Sellers.css, FAQ.css, Help.css, and inner-luxury.css. */
+.shop-heading,
+.page-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 18px 0 28px;
+}
+.shop-heading h1,
+.page-title-row h1,
+.tracking-card h1,
+.account-content h1,
+.page-shell > h1 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(30px, 3.8vw, 44px);
+  margin: 8px 0;
+  color: var(--slk-text);
+}
+.shop-heading p,
+.account-welcome {
+  font-size: 14px;
+  color: var(--slk-text-muted);
+}
+.shop-count,
+.page-title-row > span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--slk-text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}

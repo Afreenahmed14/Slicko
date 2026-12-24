@@ -1,0 +1,74 @@
+/* SLICKO Help & Contact */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.contact-cards .slk-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.contact-cards .slk-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--slicko-orange);
+}
+.contact-cards svg { color: var(--slicko-orange); }
+.contact-cards b {
+  font-family: var(--display);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--slk-text);
+}
+.contact-cards small {
+  font-size: 13px;
+  color: var(--slk-text-muted);
+}
+
+.slk-help-form {
+  margin-top: 16px;
+  padding: 28px;
+  max-width: 720px;
+  display: grid;
+  gap: 18px;
+}
+.slk-help-form h3 {
+  font-family: var(--display);
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0;
+  color: var(--slk-text);
+}
+.slk-help-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--slk-text);
+}
+.slk-help-form input,
+.slk-help-form textarea {
+  border: 1px solid var(--slk-border);
+  border-radius: 4px;
+  background: var(--slk-surface-alt);
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--slk-text);
+  outline: 0;
+}
+.slk-help-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 820px) {
+  .contact-cards { grid-template-columns: 1fr; }
+  .slk-help-form { padding: 20px; }
+}

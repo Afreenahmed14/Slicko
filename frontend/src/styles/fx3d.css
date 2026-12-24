@@ -1,0 +1,69 @@
+@media (prefers-reduced-motion: no-preference) {
+  :is(.slk-ref-hero, .sx-hero-stage-wrap, .wishlist-hero) img { transition: translate .25s ease-out; }
+  main { animation: fx-page .5s ease-out backwards; }
+  :is(.btn, .btn-primary) { transition: translate .15s, box-shadow .15s; }
+  :is(.btn, .btn-primary):hover { translate: 0 -3px; box-shadow: 0 8px 0 -3px rgb(0 0 0 / .25); }
+  :is(.btn, .btn-primary):active { translate: 0 1px; box-shadow: none; }
+  .modal-card { animation: fx-modal .4s cubic-bezier(.2,.8,.2,1) backwards; }
+  .slk-ref-hero { position: relative; overflow: hidden; }
+  .slk-ref-hero::after {
+    content: ""; position: absolute; right: 4%; top: 12%; width: 120px; height: 120px;
+    border: 10px solid rgb(232 117 50 / .7); border-radius: 50%; pointer-events: none; z-index: 2;
+    animation: fx-ring 9s linear infinite;
+  }
+  @supports (animation-timeline: scroll()) {
+    body::after {
+      content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 3px; background: #e87532;
+      transform-origin: left; z-index: 9999; pointer-events: none;
+      animation: fx-progress linear both; animation-timeline: scroll();
+    }
+  }
+}
+@keyframes fx-page { from { opacity: 0; translate: 0 18px; } }
+@keyframes fx-modal { from { opacity: 0; transform: perspective(900px) rotateX(-18deg) scale(.92); } }
+@keyframes fx-ring { from { transform: perspective(500px) rotateX(65deg) rotateY(0); } to { transform: perspective(500px) rotateX(65deg) rotateY(360deg); } }
+@keyframes fx-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Every product photo hovers the same way: a gentle zoom, no image swap. */
+.product-card .product-img-primary { opacity: 1 !important; visibility: visible !important; transition: scale .4s; }
+.product-card:hover .product-img-primary { scale: 1.05; }
+/* Brand cards */
+.slk-brands-grid .slk-brand-tile { background: #f3dcc6; border-color: #e3bf9d; }
+.slk-brands-grid .slk-brand-tile :is(.slk-brand-wordmark, .slk-brand-meta) { color: #2b1a0f; }
+body.dark-mode .slk-brands-grid .slk-brand-tile { background: #3b2a1e; border-color: #5a4030; }
+body.dark-mode .slk-brands-grid .slk-brand-tile :is(.slk-brand-wordmark, .slk-brand-meta) { color: #f8ead9; }
+
+/* Brand cards: equal tiles, deep colours, large initial. */
+.slk-brands-grid { align-items: stretch; gap: 18px; }
+.slk-brands-grid .slk-brand-tile, body.dark-mode .slk-brands-grid .slk-brand-tile {
+  position: relative; overflow: hidden; isolation: isolate; min-height: 160px; border: 0; border-radius: 18px;
+  background: linear-gradient(135deg, #2b1a3f, #6b2d5c); box-shadow: 0 10px 24px -14px rgb(0 0 0 / .6);
+  transition: translate .25s, box-shadow .25s;
+}
+.slk-brands-grid .slk-brand-tile:nth-child(4n+2) { background: linear-gradient(135deg, #0f2f3d, #1f6f72); }
+.slk-brands-grid .slk-brand-tile:nth-child(4n+3) { background: linear-gradient(135deg, #4a1d14, #b4532a); }
+.slk-brands-grid .slk-brand-tile:nth-child(4n+4) { background: linear-gradient(135deg, #17181c, #3d4250); }
+.slk-brands-grid .slk-brand-tile:hover { translate: 0 -6px; box-shadow: 0 22px 34px -16px rgb(0 0 0 / .65); }
+.slk-brands-grid .slk-brand-tile :is(.slk-brand-wordmark, .slk-brand-meta), body.dark-mode .slk-brands-grid .slk-brand-tile :is(.slk-brand-wordmark, .slk-brand-meta) { color: #fff; }
+.slk-brand-initial { position: absolute; right: 8px; bottom: -28px; z-index: -1; font: 700 130px/1 "Playfair Display", serif; color: rgb(255 255 255 / .12); }
+
+/* Collections pop-up */
+.slk-categories-page .slk-cat-cover { cursor: zoom-in; }
+.col-pop { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; padding: 20px; background: rgb(0 0 0 / .72); perspective: 1200px; }
+.col-pop figure { margin: 0; width: min(420px, 100%); padding: 12px; border-radius: 22px; background: #fff; color: #111; text-align: center; box-shadow: 0 40px 80px rgb(0 0 0 / .5); }
+.col-pop img { display: block; width: 100%; max-height: 62vh; object-fit: cover; border-radius: 14px; }
+.col-pop h2 { margin: 12px 0; font-size: 20px; color: #111; }
+.col-pop figure > div { display: flex; gap: 10px; }
+.col-pop :is(a, button) { flex: 1; padding: 11px; border: 0; border-radius: 999px; background: #eee; color: #111; font: inherit; cursor: pointer; }
+.col-pop a { background: #e87532; color: #fff; }
+@media (prefers-reduced-motion: no-preference) { .col-pop figure { animation: col-flip .8s ease-out; } }
+@keyframes col-flip { 0% { transform: rotateY(-90deg) scale(.7); } 45% { transform: rotateY(24deg) scale(1.05); } 72% { transform: rotateY(-10deg); } 100% { transform: none; } }
+
+/* A finished entrance animation must not keep a transform on page wrappers:
+   it breaks GSAP's pinned sections and leaves a blank screen while scrolling. */
+.sx-route-stage, .page-shell > *, .slk-page > *, .section > *, .sx-home > *, .account-layout > *,
+.checkout-main > *, .cart-grid > *, .pd > *, .two-col > * { animation-fill-mode: backwards; }
+
+/* Gender buttons: readable text on the cream pills in dark mode. */
+body.dark-mode .radio-pill:not(:has(input:checked)) { background: #fffbf0; color: #2b1d13 !important; border-color: #dccaa0; }
+body.dark-mode .radio-pill:has(input:checked) { color: #fff !important; }
