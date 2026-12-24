@@ -1,4 +1,0 @@
-/* Cart route-specific overrides. Core cart layout is in Cart.css. */
-
-/* Refined bag page: quiet borders, editorial spacing and clear purchase actions. */
-.cart-page, .cart-layout { border-radius: 3px; }

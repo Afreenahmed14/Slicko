@@ -1,9 +1,0 @@
-.slk-toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:9999;
-  max-width:min(92vw,460px);padding:12px 18px;border-radius:12px;background:#1B1B1B;color:#fff;font-size:13.5px;line-height:1.4;
-  box-shadow:0 10px 30px rgba(0,0,0,.25);text-align:center}
-@media(min-width:900px){.slk-toast{bottom:32px}}
-.slk-inline-error{margin:8px 0 0;color:#D93025;font-size:13px}
-.slk-inline-ok{margin:8px 0 0;color:#1E7B4F;font-size:13px}
-.slk-modal-field{display:block;margin:12px 0 0;text-align:left;font-size:13px}
-.slk-modal-field select,.slk-modal-field textarea{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid #d8d4cb;border-radius:8px;font:inherit;background:#fff;color:#1B1B1B}
-body.dark-mode .slk-modal-field select,body.dark-mode .slk-modal-field textarea{background:#1f1f1f;color:#f3f0ea;border-color:#444}

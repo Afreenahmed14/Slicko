@@ -1,5 +1,0 @@
-/* Legacy shared product detail helper rules cleaned of pink/purple/navy tokens.
-   Active gallery & product detail styles live in src/pages/product/Product.css. */
-.similar-section {
-  padding-top: 36px;
-}
