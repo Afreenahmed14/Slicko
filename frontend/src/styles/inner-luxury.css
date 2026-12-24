@@ -1,0 +1,497 @@
+/* ==========================================================================
+   SLICKO — CINEMATIC LUXURY INNER PAGE DESIGN SYSTEM
+   Strictly scoped to inner routes (.slk-page, .page-shell, .auth-page, .success-page)
+   Protected Home page (.sx-home) is untouched.
+   ========================================================================== */
+
+:root {
+  --slicko-midnight: #111214;
+  --slicko-charcoal: #1B1B1B;
+  --slicko-orange: #E87532;
+  --slicko-orange-hover: #D46322;
+  --slicko-ivory: #F7F5F0;
+  --slicko-white: #FFFFFF;
+  --slicko-beige: #D8C2A8;
+  --slicko-graphite: #777777;
+  --slicko-green: #23834A;
+
+  --slk-surface: #FFFFFF;
+  --slk-surface-alt: #EFECE5;
+  --slk-surface-elevated: #FFFFFF;
+  --slk-border: rgba(17, 18, 20, 0.11);
+  --slk-border-strong: rgba(17, 18, 20, 0.22);
+  --slk-text: #111214;
+  --slk-text-muted: #777777;
+  --slk-shadow: 0 14px 38px rgba(17, 18, 20, 0.07);
+  --slk-shadow-hover: 0 22px 48px rgba(17, 18, 20, 0.12);
+  --slk-glass: rgba(255, 255, 255, 0.86);
+}
+
+body.dark-mode {
+  --slk-surface: #1B1B1B;
+  --slk-surface-alt: #141518;
+  --slk-surface-elevated: #222327;
+  --slk-border: rgba(247, 245, 240, 0.11);
+  --slk-border-strong: rgba(216, 194, 168, 0.28);
+  --slk-text: #F7F5F0;
+  --slk-text-muted: #A6A198;
+  --slk-shadow: 0 20px 50px rgba(0, 0, 0, 0.48);
+  --slk-shadow-hover: 0 28px 64px rgba(0, 0, 0, 0.62);
+  --slk-glass: rgba(27, 27, 27, 0.85);
+}
+
+/* ---------- Shared Inner Page Shell & Editorial Header Banner ---------- */
+.slk-page.page-shell,
+.page-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 28px 4.5% 88px;
+  color: var(--slk-text);
+}
+
+.slk-breadcrumb,
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--slk-text-muted);
+  margin-bottom: 22px;
+}
+.slk-breadcrumb a,
+.breadcrumb a {
+  color: var(--slk-text-muted);
+  transition: color 0.2s ease;
+}
+.slk-breadcrumb a:hover,
+.breadcrumb a:hover {
+  color: var(--slicko-orange);
+}
+
+.slk-editorial-head {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  padding: 28px 32px;
+  margin-bottom: 28px;
+  border-radius: 6px;
+  background: var(--slicko-midnight);
+  color: var(--slicko-ivory);
+  border: 1px solid rgba(216, 194, 168, 0.2);
+  overflow: hidden;
+  isolation: isolate;
+}
+.slk-editorial-head::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 88% 20%, rgba(232, 117, 50, 0.26), transparent 48%);
+}
+.slk-editorial-head .eyebrow,
+body:not(.dark-mode) .page-shell .slk-editorial-head .eyebrow {
+  color: var(--slicko-beige);
+}
+.slk-editorial-head h1,
+body:not(.dark-mode) .page-shell .slk-editorial-head h1 {
+  font-family: var(--display);
+  font-size: clamp(30px, 3.8vw, 48px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin: 10px 0 8px;
+  color: #FFFFFF;
+}
+.slk-editorial-head h1 em,
+body:not(.dark-mode) .page-shell .slk-editorial-head h1 em {
+  color: var(--slicko-orange) !important;
+  -webkit-text-fill-color: var(--slicko-orange) !important;
+  font-style: italic;
+}
+.slk-editorial-head p,
+body:not(.dark-mode) .page-shell .slk-editorial-head p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(247, 245, 240, 0.8);
+  max-width: 54ch;
+}
+body:not(.dark-mode) .page-shell .slk-cat-cover b {
+  color: #FFFFFF;
+}
+body:not(.dark-mode) .page-shell .slk-cat-cover span {
+  color: var(--slicko-orange);
+}
+body:not(.dark-mode) .page-shell .slk-cat-cover .slk-cat-idx {
+  color: var(--slicko-beige);
+}
+body:not(.dark-mode) .page-shell .coupon-left b {
+  color: var(--slicko-beige);
+}
+body:not(.dark-mode) .page-shell .radio-pill:has(input:checked),
+body:not(.dark-mode) .page-shell .radio-pill:has(input:checked) b,
+body:not(.dark-mode) .page-shell .slk-step-pill.is-done b {
+  color: var(--slk-text);
+}
+body:not(.dark-mode) .page-shell .radio-pill:has(input:checked) {
+  color: #FFFFFF;
+}
+.slk-head-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-radius: 3px;
+  border: 1px solid rgba(216, 194, 168, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--slicko-beige);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ---------- Shared Surfaces, Buttons, Empty & Loading States ---------- */
+.slk-card {
+  background: var(--slk-surface);
+  border: 1px solid var(--slk-border);
+  border-radius: 6px;
+  box-shadow: var(--slk-shadow);
+}
+
+.slk-page .state-panel,
+.slk-page .empty-state {
+  background: var(--slk-surface);
+  border: 1px solid var(--slk-border);
+  border-radius: 6px;
+  padding: 64px 24px;
+  text-align: center;
+  box-shadow: var(--slk-shadow);
+}
+.slk-page .empty-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--slicko-midnight);
+  color: var(--slicko-beige);
+  border: 1px solid rgba(216, 194, 168, 0.35);
+  display: grid;
+  place-items: center;
+  font-family: var(--display);
+  font-size: 26px;
+  margin: 0 auto 18px;
+}
+.slk-page .empty-state h2 {
+  font-family: var(--display);
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 500;
+  color: var(--slk-text);
+  margin: 0 0 8px;
+}
+.slk-page .empty-state p {
+  font-size: 14px;
+  color: var(--slk-text-muted);
+  margin: 0 auto 24px;
+  max-width: 44ch;
+}
+
+/* ---------- Confirm Modal Cinematic Refresh ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 18, 20, 0.72);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  z-index: 300;
+  padding: 20px;
+}
+.modal-card {
+  background: var(--slk-surface-elevated);
+  color: var(--slk-text);
+  border: 1px solid var(--slk-border-strong);
+  border-radius: 6px;
+  max-width: 400px;
+  width: 100%;
+  padding: 30px 26px;
+  text-align: center;
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
+}
+.modal-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(232, 117, 50, 0.14);
+  color: var(--slicko-orange);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+}
+.modal-card h3 {
+  font-family: var(--display);
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0 0 8px;
+  color: var(--slk-text);
+}
+.modal-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--slk-text-muted);
+  margin: 0 0 22px;
+}
+.modal-actions {
+  display: flex;
+  gap: 12px;
+}
+.modal-actions .btn {
+  flex: 1;
+}
+
+@media (max-width: 760px) {
+  .slk-page.page-shell,
+  .page-shell {
+    padding: 20px 4.5% 84px;
+  }
+  .slk-editorial-head {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 20px;
+    gap: 14px;
+  }
+}
+
+/* ==========================================================================
+   REFERENCE-ACCURATE FULL-BLEED CINEMATIC INNER SYSTEM (.slk-ref-page)
+   Matches reference image: Full-bleed dark hero -> Warm Ivory (#F7F5F0) workspace
+   ========================================================================== */
+.slk-ref-page {
+  min-height: 75vh;
+  background: var(--slicko-ivory);
+  color: var(--slicko-midnight);
+  padding-bottom: 84px;
+}
+body.dark-mode .slk-ref-page {
+  background: var(--slicko-midnight);
+  color: var(--slicko-ivory);
+}
+
+.slk-ref-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 4.5%;
+}
+
+/* Full-width dark campaign banner with atmospheric blended right photography */
+.slk-ref-hero {
+  position: relative;
+  background: #111214;
+  color: #FFFFFF;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(216, 194, 168, 0.14);
+}
+.slk-ref-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 76% 45%, rgba(232, 117, 50, 0.16), transparent 52%);
+  pointer-events: none;
+  z-index: 2;
+}
+.slk-ref-hero-inner {
+  position: relative;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 28px 4.5% 32px;
+  min-height: 186px;
+  display: flex;
+  align-items: center;
+  z-index: 3;
+}
+.slk-ref-hero-copy {
+  max-width: 560px;
+  position: relative;
+  z-index: 3;
+}
+.slk-ref-hero h1,
+body:not(.dark-mode) .page-shell .slk-ref-hero h1,
+body:not(.dark-mode) .slk-ref-hero h1 {
+  font-family: 'Playfair Display', var(--display), Georgia, serif;
+  font-size: clamp(30px, 3.8vw, 48px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+  color: #FFFFFF;
+}
+.slk-ref-hero h1 .accent,
+body:not(.dark-mode) .slk-ref-hero h1 .accent {
+  color: var(--slicko-orange);
+  font-style: normal;
+}
+.slk-ref-hero p,
+body:not(.dark-mode) .page-shell .slk-ref-hero p,
+body:not(.dark-mode) .slk-ref-hero p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(247, 245, 240, 0.78);
+  max-width: 46ch;
+}
+.slk-ref-hero-media {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(54%, 700px);
+  pointer-events: none;
+  z-index: 1;
+}
+.slk-ref-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 16%;
+  display: block;
+  filter: contrast(1.05) brightness(0.9);
+}
+.slk-ref-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #111214 0%, rgba(17, 18, 20, 0.9) 18%, rgba(17, 18, 20, 0.25) 58%, rgba(17, 18, 20, 0.65) 100%),
+    linear-gradient(180deg, rgba(17, 18, 20, 0.3) 0%, transparent 30%, rgba(17, 18, 20, 0.45) 100%);
+}
+
+/* Framed White Luxury Product Cards inside .slk-ref-page (Reference 01, 02, 05) */
+.slk-ref-page .product-card,
+.slk-product-shell .product-card {
+  background: var(--slk-surface);
+  border: 1px solid var(--slk-border);
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 14px;
+  box-shadow: 0 3px 14px rgba(17, 18, 20, 0.04);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.22s ease;
+}
+.slk-ref-page .product-card:hover,
+.slk-product-shell .product-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(232, 117, 50, 0.4);
+  box-shadow: 0 14px 32px rgba(17, 18, 20, 0.09);
+}
+.slk-ref-page .product-image-wrap,
+.slk-product-shell .product-image-wrap {
+  aspect-ratio: 4 / 4.4;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 1px solid var(--slk-border);
+}
+.slk-ref-page .product-info,
+.slk-product-shell .product-info {
+  padding: 12px 14px 0;
+  gap: 4px;
+}
+.slk-ref-page .product-title,
+.slk-product-shell .product-title {
+  min-height: 2.6em;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.slk-ref-page .product-tag,
+.slk-product-shell .product-tag {
+  border-radius: 4px;
+  font-size: 10px;
+  padding: 4px 8px;
+}
+
+/* Horizontal pill filter bar right beneath hero */
+.slk-ref-chips-wrap {
+  padding: 20px 0 16px;
+}
+.slk-ref-chips-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.slk-ref-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0;
+}
+.slk-ref-chips::-webkit-scrollbar {
+  display: none;
+}
+.slk-ref-chip {
+  flex: 0 0 auto;
+  height: 36px;
+  padding: 0 18px;
+  border-radius: 6px;
+  border: 1px solid rgba(17, 18, 20, 0.14);
+  background: #FFFFFF;
+  color: #1B1B1B;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+body.dark-mode .slk-ref-chip {
+  background: #1B1B1B;
+  color: #F7F5F0;
+  border-color: rgba(247, 245, 240, 0.14);
+}
+.slk-ref-chip:hover {
+  border-color: var(--slicko-orange);
+  color: var(--slicko-orange);
+}
+.slk-ref-chip.active {
+  background: var(--slicko-orange);
+  border-color: var(--slicko-orange);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.slk-ref-surface {
+  background: #FFFFFF;
+  border: 1px solid rgba(17, 18, 20, 0.09);
+  border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(17, 18, 20, 0.04);
+}
+body.dark-mode .slk-ref-surface {
+  background: #1B1B1B;
+  border-color: rgba(247, 245, 240, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 760px) {
+  .slk-ref-hero-inner {
+    min-height: 168px;
+    padding: 26px 4.5% 28px;
+  }
+  .slk-ref-hero-media {
+    width: 68%;
+    opacity: 0.72;
+  }
+  .slk-ref-hero p,
+  body:not(.dark-mode) .slk-ref-hero p {
+    font-size: 13px;
+    max-width: 30ch;
+  }
+}

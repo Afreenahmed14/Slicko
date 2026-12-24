@@ -1,0 +1,217 @@
+.slk-orders-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 4.5% 0;
+}
+
+.slk-orders-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.slk-orders-search {
+  position: relative;
+  min-width: 240px;
+}
+
+.slk-orders-search svg {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--slk-text-muted);
+}
+
+.slk-orders-search input {
+  width: 100%;
+  height: 36px;
+  padding: 0 12px 0 34px;
+  border-radius: 6px;
+  border: 1px solid var(--slk-border);
+  background: var(--slk-surface);
+  color: var(--slk-text);
+  font-size: 13px;
+}
+
+.slk-order-card {
+  background: var(--slk-surface);
+  border: 1px solid var(--slk-border);
+  border-radius: 8px;
+  padding: 22px 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 3px 14px rgba(17, 18, 20, 0.04);
+}
+
+.slk-order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--slk-border);
+}
+
+.slk-order-id {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--slk-text);
+  margin: 0 0 3px;
+}
+
+.slk-order-date {
+  font-size: 12.5px;
+  color: var(--slk-text-muted);
+}
+
+.slk-order-total {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--slk-text);
+}
+
+.slk-order-thumbs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+}
+
+.slk-order-thumbs img {
+  width: 58px;
+  height: 70px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid var(--slk-border);
+  background: var(--slk-surface-alt);
+}
+
+.slk-order-items-meta {
+  font-size: 13px;
+  color: var(--slk-text-muted);
+  margin-left: 6px;
+}
+
+/* Horizontal 4-Stage Visual Timeline */
+.slk-order-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 12px 0 18px;
+  position: relative;
+}
+
+.slk-tl-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.slk-tl-node:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 52%;
+  right: -48%;
+  height: 2px;
+  background: var(--slk-border);
+  z-index: 1;
+}
+
+.slk-tl-node.done:not(:last-child)::after {
+  background: var(--slicko-orange);
+}
+
+.slk-tl-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--slk-border-strong);
+  background: var(--slk-surface);
+  position: relative;
+  z-index: 2;
+  margin-bottom: 6px;
+}
+
+.slk-tl-node.done .slk-tl-dot {
+  background: var(--slicko-orange);
+  border-color: var(--slicko-orange);
+  box-shadow: 0 0 0 3px rgba(232, 117, 50, 0.16);
+}
+
+.slk-tl-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--slk-text-muted);
+}
+
+.slk-tl-node.done .slk-tl-label {
+  color: var(--slk-text);
+}
+
+.slk-order-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--slk-border);
+}
+
+.slk-order-status-note {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--slk-text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.slk-order-status-note.is-delivered {
+  color: var(--slicko-green);
+  font-weight: 600;
+}
+
+.slk-order-status-note.is-cancelled {
+  color: #C93B2B;
+  font-weight: 600;
+}
+
+.slk-order-btn {
+  height: 36px;
+  padding: 0 18px;
+  border-radius: 6px;
+  border: 1px solid var(--slk-border-strong);
+  background: var(--slk-surface);
+  color: var(--slk-text);
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.slk-order-btn:hover {
+  border-color: var(--slicko-orange);
+  color: var(--slicko-orange);
+}
+
+@media (max-width: 680px) {
+  .slk-order-card {
+    padding: 16px;
+  }
+  .slk-tl-label {
+    font-size: 10.5px;
+  }
+  .slk-orders-search {
+    width: 100%;
+  }
+}

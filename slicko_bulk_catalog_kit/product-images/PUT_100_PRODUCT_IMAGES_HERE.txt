@@ -1,0 +1,1 @@
+Add one licensed/owned product image per SKU. See ../README.md for naming examples.
