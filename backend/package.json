@@ -11,7 +11,8 @@
     "test:watch": "jest --watch",
     "seed:categories": "node src/scripts/seedCategories.js",
     "seed:products": "node src/scripts/seedProducts.js",
-    "migrate:vendor-shipments": "node src/scripts/migrateVendorShipments.js"
+    "migrate:vendor-shipments": "node src/scripts/migrateVendorShipments.js",
+    "media:products": "node src/scripts/enrichProductImages.js"
   },
   "engines": {
     "node": ">=20"

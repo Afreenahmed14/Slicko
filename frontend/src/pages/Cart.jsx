@@ -8,7 +8,7 @@ import { money } from '../components/ProductCard';
 import { PLACEHOLDER } from '../images';
 
 export default function Cart() {
-  const { cart, setQty, removeLine, subtotal, delivery, busy, error, refresh } = useShop();
+  const { cart, setQty, removeLine, subtotal, delivery, payable, busy, error, refresh } = useShop();
   const { isAuthed } = useAuth();
   return (
     <section className="wrap section">
@@ -32,7 +32,7 @@ export default function Cart() {
               <h3>Order Summary</h3>
               <div><span>Subtotal</span><b>{money(subtotal)}</b></div>
               <div><span>Delivery</span><b>{delivery ? money(delivery) : 'Free'}</b></div>
-              <div className="total"><span>Total</span><b>{money(subtotal + delivery)}</b></div>
+              <div className="total"><span>Total</span><b>{money(payable)}</b></div>
               <Link className="btn btn-primary full lg" to="/checkout">Proceed to Checkout</Link>
               <Link className="btn btn-ghost full" to="/new-arrivals">Continue Shopping</Link>
             </aside>

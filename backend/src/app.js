@@ -161,6 +161,7 @@ app.use(
   "/api/v1/seller/products",
   require("./modules/sellers/seller.product.routes")
 );
+app.use("/api/v1/seller/media", require("./modules/sellers/seller.media.routes"));
 app.use(
   "/api/v1/seller/dashboard",
   require("./modules/sellers/seller.dashboard.routes")
@@ -176,6 +177,7 @@ app.use(
 
 // Admin portal
 app.use("/api/v1/admin", require("./modules/admin/admin.routes"));
+app.use("/api/v1/admin/pixabay", require("./modules/explore/pixabay-admin.routes"));
 app.use(
   "/api/v1/admin/delivery",
   require("./modules/delivery/delivery.routes")

@@ -1,0 +1,12 @@
+const router = require("express").Router();
+const { protect, authorize } = require("../../middleware/auth");
+const c = require("./seller.media.controller");
+router.use(protect, authorize("seller"));
+router.get("/images/search", c.searchImages);
+router.get("/videos/search", c.searchVideos);
+router.post("/products/import-image", c.importProductImage);
+router.get("/reels", c.listReels);
+router.post("/reels", c.createReel);
+router.patch("/reels/:reelId", c.updateReel);
+router.delete("/reels/:reelId", c.deleteReel);
+module.exports = router;

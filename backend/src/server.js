@@ -5,7 +5,7 @@ const env = require("./config/env");
 let server;
 async function start() {
   await connectDatabase();
-  server = app.listen(env.PORT, () => console.log(`SLICKO API running on port ${env.PORT}`));
+  server = app.listen(env.PORT, "0.0.0.0", () => console.log(`SLICKO API running on 0.0.0.0:${env.PORT}`));
 }
 async function shutdown(signal) {
   console.log(`${signal} received. Closing server...`);

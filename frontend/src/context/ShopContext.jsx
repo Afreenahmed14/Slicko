@@ -13,6 +13,8 @@ export function ShopProvider({ children }) {
   const nav = useNavigate();
   const loc = useLocation();
   const [cart, setCart] = useState([]);
+  const [cartPricing, setCartPricing] = useState(null);
+  const [savedForLater, setSavedForLater] = useState([]);
   const [wish, setWish] = useState([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -23,13 +25,13 @@ export function ShopProvider({ children }) {
     setError('');
     try {
       const [c, w] = await Promise.all([cartApi.get(), wishApi.get()]);
-      setCart(c); setWish(w);
+      setCart(Array.isArray(c) ? c : (c?.items || [])); setCartPricing(c?.pricing || null); setSavedForLater(c?.savedForLater || []); setWish(w);
     } catch (e) { setError(e.message); }
   }, []);
 
   useEffect(() => {
     if (!ready) return;
-    if (isAuthed) refresh(); else { setCart([]); setWish([]); }
+    if (isAuthed) refresh(); else { setCart([]); setCartPricing(null); setSavedForLater([]); setWish([]); }
   }, [isAuthed, ready, refresh]);
 
   const needLogin = useCallback(() => { nav('/login', { state: { from: loc.pathname + loc.search } }); return false; }, [nav, loc]);
@@ -42,11 +44,12 @@ export function ShopProvider({ children }) {
 
   const wishIds = useMemo(() => new Set(wish.map(p => p.id)), [wish]);
   const value = useMemo(() => ({
-    cart, wish, busy, error, toast, refresh, wishIds,
+    cart, cartPricing, savedForLater, wish, busy, error, toast, refresh, wishIds,
     cartCount: cart.reduce((n, i) => n + i.quantity, 0),
     wishCount: wish.length,
-    subtotal: cart.reduce((n, i) => n + i.product.price * i.quantity, 0),
-    delivery: (() => { const s = cart.reduce((n, i) => n + i.product.price * i.quantity, 0); return !s || s >= DELIVERY_FEE.threshold ? 0 : DELIVERY_FEE.fee; })(),
+    subtotal: Number(cartPricing?.payable != null ? cartPricing.payable - (cartPricing.deliveryCharges || 0) : cart.reduce((n, i) => n + i.product.price * i.quantity, 0)),
+    delivery: Number(cartPricing?.deliveryCharges ?? 0),
+    payable: Number(cartPricing?.payable ?? cart.reduce((n, i) => n + i.product.price * i.quantity, 0)),
     addToCart: async (product, qty = 1, size) => { if (!isAuthed) return needLogin(); const ok = await run(() => cartApi.add(product.id, qty, size)); if (ok) say('Added to cart'); return ok; },
     setQty: (lineId, q) => run(() => q < 1 ? cartApi.remove(lineId) : cartApi.update(lineId, q)),
     removeLine: lineId => run(() => cartApi.remove(lineId)),
@@ -55,6 +58,6 @@ export function ShopProvider({ children }) {
       return run(() => wishIds.has(product.id) ? wishApi.remove(product.id) : wishApi.add(product.id));
     },
     removeWish: id => run(() => wishApi.remove(id)),
-  }), [cart, wish, busy, error, toast, wishIds, isAuthed, refresh]); // eslint-disable-line
+  }), [cart, cartPricing, savedForLater, wish, busy, error, toast, wishIds, isAuthed, refresh]); // eslint-disable-line
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

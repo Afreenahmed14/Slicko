@@ -275,7 +275,13 @@ export const sellerProducts = {
 
 // ---- Cart (keyed by productId) -------------------------------------------
 export const cart = {
-  get: () => request(E.cart).then(b => { const d = unwrap(b); setServerDeliveryFee(d?.cart?.deliveryFee); return toList(d?.items ? d.items : d?.cart?.items ? d.cart.items : b).map(toUiCartLine); }),
+  get: () => request(E.cart).then(b => {
+    const d = unwrap(b); const raw = d?.cart || d;
+    const lines = Array.isArray(raw?.items) ? raw.items : toList(b);
+    const pricing = raw?.pricing || null;
+    setServerDeliveryFee(Number(pricing?.deliveryCharges ?? raw?.deliveryFee ?? 0));
+    return { items: lines.map(toUiCartLine), pricing, savedForLater: (raw?.savedForLater || []).map(toUiCartLine) };
+  }),
   // POST /cart/items  { productId, quantity }
   add: (productId, quantity = 1) => request(E.cartAdd, { method: 'POST', body: { productId, quantity } }),
   update: (productId, quantity) => request(E.cartItem(productId), { method: 'PATCH', body: { quantity } }),

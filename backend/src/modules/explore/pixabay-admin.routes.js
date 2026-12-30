@@ -1,0 +1,10 @@
+const router = require('express').Router();
+const { protect, authorize } = require('../../middleware/auth');
+const controller = require('./pixabay-admin.controller');
+router.use(protect, authorize('admin'));
+router.get('/videos/search', controller.searchVideos);
+router.get('/reels', controller.listAdmin);
+router.post('/reels/import', controller.importReel);
+router.patch('/reels/:reelId/publish', controller.publishReel);
+router.delete('/reels/:reelId', controller.deleteReel);
+module.exports = router;
